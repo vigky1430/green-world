@@ -58,10 +58,10 @@ export default function HomePage() {
   yearsExperience = Math.max(0, yearsExperience);
 
   const workingImages = [
-    "/images/working images/working-image-1.jpeg",
-    "/images/working images/working-image-2.jpeg",
-    "/images/working images/working-image-3.jpeg",
-    "/images/working images/working-image-4.jpeg",
+    "/images/tree-planting/tree-planting-1.jpeg",
+    "/images/tree-planting/tree-planting-2.jpeg",
+    "/images/landscape-maintanance/landscape-maintanance-4.jpeg",
+    "/images/landscape-maintanance/landscape-maintanance-5.jpeg",
   ];
 
   return (
@@ -142,46 +142,46 @@ export default function HomePage() {
           <p className="text-on-surface-variant max-w-2xl mx-auto">From residential retreats to commercial landscapes, we provide end-to-end solutions that harmonize with nature.</p>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="md:col-span-2 group relative overflow-hidden rounded-2xl bg-surface-container h-[400px]">
-              <Link href="/services">
-                  <img className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="large scale landscape architectural project with stone paths and diverse ornamental plants" src="/images/WhatsApp Image 2026-05-03 at 6.54.33 PM.jpeg" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
-                  <div className="absolute bottom-0 left-0 p-8 text-on-primary">
-                    <h3 className="text-3xl font-bold mb-2">Landscape Design and Build works</h3>
-                    <p className="text-on-primary-container/90 max-w-md">Custom design plans that blend aesthetics with functionality for your unique space.</p>
-                  </div>
-              </Link>
-            </div>
-            <div className="group relative overflow-hidden rounded-2xl bg-surface-container h-[400px]">
-              <Link href="/services">
-                  <img className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="professional gardener trimming hedges with precision tools in a formal garden" src="/images/WhatsApp Image 2026-05-03 at 7.03.52 PM.jpeg" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
-                  <div className="absolute bottom-0 left-0 p-8 text-on-primary">
-                    <h3 className="text-2xl font-bold mb-2">Landscape maintenance</h3>
-                    <p className="text-on-primary-container/90">Year-round maintenance to keep your greenery thriving and pristine.</p>
-                  </div>
-              </Link>
-            </div>
-            <div className="group relative overflow-hidden rounded-2xl bg-surface-container h-[400px]">
-              <Link href="/services">
-                  <img className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="vibrant and seasonal fresh flower floral display arrangement" src="/images/floral-display/floral-display-1.jpeg" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
-                  <div className="absolute bottom-0 left-0 p-8 text-on-primary">
-                    <h3 className="text-2xl font-bold mb-2">Fresh Flower Floral Display</h3>
-                    <p className="text-on-primary-container/90">Vibrant and seasonal floral arrangements for events or daily aesthetics.</p>
-                  </div>
-              </Link>
-            </div>
-            <div className="md:col-span-2 group relative overflow-hidden rounded-2xl bg-surface-container h-[400px]">
-              <Link href="/services">
-                  <img className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="modern hydroculture planting solution for indoor environment" src="/images/hydro-culture/hydro-culture-1.jpeg" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
-                  <div className="absolute bottom-0 left-0 p-8 text-on-primary">
-                    <h3 className="text-3xl font-bold mb-2">Hydroculture Service</h3>
-                    <p className="text-on-primary-container/90 max-w-md">Soil-less planting solutions for indoor and unique outdoor spaces.</p>
-                  </div>
-              </Link>
-            </div>
+          <div className="md:col-span-2 group relative overflow-hidden rounded-2xl bg-surface-container h-[400px]">
+            <Link href="/services">
+              <img className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="large scale landscape architectural project with stone paths and diverse ornamental plants" src="/images/WhatsApp Image 2026-05-03 at 6.54.33 PM.jpeg" />
+              <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
+              <div className="absolute bottom-0 left-0 p-8 text-on-primary">
+                <h3 className="text-3xl font-bold mb-2">Landscape Design and Build works</h3>
+                <p className="text-on-primary-container/90 max-w-md">Custom design plans that blend aesthetics with functionality for your unique space.</p>
+              </div>
+            </Link>
+          </div>
+          <div className="group relative overflow-hidden rounded-2xl bg-surface-container h-[400px]">
+            <Link href="/services">
+              <img className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="professional gardener trimming hedges with precision tools in a formal garden" src="/images/WhatsApp Image 2026-05-03 at 7.03.52 PM.jpeg" />
+              <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
+              <div className="absolute bottom-0 left-0 p-8 text-on-primary">
+                <h3 className="text-2xl font-bold mb-2">Landscape maintenance</h3>
+                <p className="text-on-primary-container/90">Year-round maintenance to keep your greenery thriving and pristine.</p>
+              </div>
+            </Link>
+          </div>
+          <div className="group relative overflow-hidden rounded-2xl bg-surface-container h-[400px]">
+            <Link href="/services">
+              <img className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="vibrant and seasonal fresh flower floral display arrangement" src="/images/floral-display/floral-display-1.jpeg" />
+              <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
+              <div className="absolute bottom-0 left-0 p-8 text-on-primary">
+                <h3 className="text-2xl font-bold mb-2">Fresh Flower Floral Display</h3>
+                <p className="text-on-primary-container/90">Vibrant and seasonal floral arrangements for events or daily aesthetics.</p>
+              </div>
+            </Link>
+          </div>
+          <div className="md:col-span-2 group relative overflow-hidden rounded-2xl bg-surface-container h-[400px]">
+            <Link href="/services">
+              <img className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="modern hydroculture planting solution for indoor environment" src="/images/hydro-culture/hydro-culture-1.jpeg" />
+              <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
+              <div className="absolute bottom-0 left-0 p-8 text-on-primary">
+                <h3 className="text-3xl font-bold mb-2">Hydroculture Service</h3>
+                <p className="text-on-primary-container/90 max-w-md">Soil-less planting solutions for indoor and unique outdoor spaces.</p>
+              </div>
+            </Link>
+          </div>
         </div>
       </section>
 
@@ -250,9 +250,9 @@ export default function HomePage() {
             </div>
             <div className="flex-shrink-0">
               <Link href="/contact-us">
-              <button className="bg-secondary-fixed text-on-secondary-fixed px-10 py-5 rounded-2xl font-black text-xl hover:bg-secondary-fixed-dim transition-all shadow-lg hover:-translate-y-1 cursor-pointer">
-                Book Your Consultation
-              </button>
+                <button className="bg-secondary-fixed text-on-secondary-fixed px-10 py-5 rounded-2xl font-black text-xl hover:bg-secondary-fixed-dim transition-all shadow-lg hover:-translate-y-1 cursor-pointer">
+                  Book Your Consultation
+                </button>
               </Link>
             </div>
           </div>
