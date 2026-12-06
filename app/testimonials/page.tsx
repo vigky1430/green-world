@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 
 const PAGE_URL = "https://www.greenworld.sg/testimonials";
@@ -126,10 +127,6 @@ async function fetchTestimonials(): Promise<Testimonial[]> {
     const text = await res.text();
     const lines = text.trim().split("\n");
 
-    if (lines.length > 1) {
-      const sampleCols = parseCSVLine(lines[1]);
-    }
-
     const mapped = lines.slice(1).map((line) => {
       const cols = parseCSVLine(line);
       return {
@@ -185,20 +182,22 @@ export default async function TestimonialsPage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative h-[400px] flex items-center justify-center overflow-hidden">
+      <section className="relative min-h-[300px] md:min-h-[400px] py-14 flex items-center justify-center overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img
+          <Image
             alt="lush landscaped residential garden with stone paths, vibrant manicured green grass, and ornamental shrubs in soft afternoon sunlight"
-            className="w-full h-full object-cover"
+            fill
+            sizes="100vw"
+            className="object-cover"
             src="/images/WhatsApp Image 2026-05-03 at 6.54.33 PM.jpeg"
           />
           <div className="absolute inset-0 bg-primary/40 backdrop-blur-[6px]"></div>
         </div>
         <div className="relative z-10 text-center px-6 max-w-7xl mx-auto">
-          <h1 className="text-5xl md:text-7xl font-extrabold text-white tracking-tight mb-4">
+          <h1 className="text-4xl sm:text-5xl md:text-7xl font-extrabold text-white tracking-tight mb-4">
             Happy Client Reviews
           </h1>
-          <p className="text-xl text-on-primary-container max-w-2xl mx-auto font-medium">
+          <p className="text-lg md:text-xl text-on-primary-container max-w-2xl mx-auto font-medium">
             Hear from the homeowners and businesses we&apos;ve helped transform
             into green paradises.
           </p>
@@ -206,29 +205,29 @@ export default async function TestimonialsPage() {
       </section>
 
       {/* Testimonials Grid */}
-      <section className="py-16 md:py-24 px-6 max-w-7xl mx-auto">
+      <section className="py-12 md:py-24 px-6 max-w-7xl mx-auto">
         {testimonials.length === 0 ? (
-          <div className="text-center py-16 px-6 bg-surface-container-lowest rounded-3xl border border-outline-variant/30 shadow-sm max-w-2xl mx-auto">
+          <div className="text-center py-12 md:py-16 px-6 bg-surface-container-lowest rounded-3xl border border-outline-variant/30 shadow-sm max-w-2xl mx-auto">
             <div className="mb-6 inline-flex items-center justify-center w-20 h-20 rounded-full bg-primary/5 text-primary">
-              <span className="material-symbols-outlined text-4xl">
+              <span className="material-symbols-outlined !text-4xl">
                 construction
               </span>
             </div>
             <h2 className="text-2xl md:text-3xl font-headline font-extrabold text-on-surface mb-4">
               Exciting Projects in Progress
             </h2>
-            <p className="text-lg text-on-surface-variant max-w-md mx-auto leading-relaxed">
+            <p className="text-base md:text-lg text-on-surface-variant max-w-md mx-auto leading-relaxed">
               We are currently working on many beautiful landscaping projects. We
               look forward to showcasing our clients&apos; reviews and results
               with you in the near future!
             </p>
-            <div className="mt-10 flex flex-col sm:flex-row justify-center gap-4">
+            <div className="mt-8 md:mt-10 flex flex-col sm:flex-row justify-center gap-4">
               <Link
                 href="/projects"
                 className="inline-flex items-center justify-center px-8 py-3 rounded-full bg-primary text-on-primary font-bold hover:bg-primary/90 transition-all shadow-md hover:shadow-lg active:scale-95"
               >
                 View Our Portfolio
-                <span className="material-symbols-outlined ml-2 text-sm">
+                <span className="material-symbols-outlined ml-2 !text-sm">
                   arrow_forward
                 </span>
               </Link>
@@ -241,11 +240,11 @@ export default async function TestimonialsPage() {
             </div>
           </div>
         ) : (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
             {testimonials.map((t, index) => (
               <div
                 key={t.no || index}
-                className="bg-surface-container-low p-8 rounded-xl border border-outline-variant shadow-sm flex flex-col justify-between h-full"
+                className="bg-surface-container-low p-6 md:p-8 rounded-xl border border-outline-variant shadow-sm flex flex-col justify-between h-full"
               >
                 {/* Stars + Quote */}
                 <div>

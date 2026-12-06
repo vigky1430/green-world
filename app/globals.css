@@ -49,9 +49,9 @@
   --color-surface-variant: #e2e3dc;
   --color-on-background: #1a1c18;
 
-  --font-headline: "Manrope", sans-serif;
-  --font-body: "Work Sans", sans-serif;
-  --font-label: "Work Sans", sans-serif;
+  --font-headline: var(--font-manrope), sans-serif;
+  --font-body: var(--font-work-sans), sans-serif;
+  --font-label: var(--font-work-sans), sans-serif;
 
   --animate-gradient-x: gradient-x 3s ease infinite;
   --animate-wave: wave 3s ease-in-out infinite;
@@ -81,6 +81,7 @@
   }
   body { 
     font-family: var(--font-body);
+    overflow-x: clip;
   }
   h1, h2, h3, h4 { 
     font-family: var(--font-headline); 
@@ -118,5 +119,12 @@ dialog::backdrop {
     background-image: 
         radial-gradient(at 0% 0%, rgba(46, 125, 50, 0.05) 0px, transparent 50%),
         radial-gradient(at 100% 0%, rgba(102, 187, 106, 0.05) 0px, transparent 50%);
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
   }
 }

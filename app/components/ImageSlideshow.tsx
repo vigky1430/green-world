@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
 
 interface ImageSlideshowProps {
   images: string[];
@@ -23,11 +24,13 @@ export default function ImageSlideshow({ images, interval = 3000 }: ImageSlidesh
   return (
     <div className="relative w-full h-full overflow-hidden rounded-3xl">
       {images.map((image, index) => (
-        <img
+        <Image
           key={image}
           src={image}
           alt={`Landscaping progress ${index + 1}`}
-          className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ease-in-out ${
+          fill
+          sizes="(max-width: 768px) 100vw, 50vw"
+          className={`object-cover transition-opacity duration-1000 ease-in-out ${
             index === currentIndex ? "opacity-100" : "opacity-0"
           }`}
         />

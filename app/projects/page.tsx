@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import ProjectsGallery from "./ProjectsGallery";
 
@@ -46,20 +47,20 @@ export default function ProjectsPage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="px-6 mb-24 max-w-screen-2xl mx-auto pt-8">
-        <div className="flex flex-col md:flex-row gap-16 items-start">
-          <div className="w-full md:w-1/2 pt-12 md:pt-24">
-            <h1 className="font-headline text-[2.5rem] md:text-[3.5rem] leading-tight tracking-[-0.02em] font-extrabold text-on-surface mb-6">
+      <section className="px-6 mb-12 md:mb-24 max-w-screen-2xl mx-auto pt-4 md:pt-8">
+        <div className="flex flex-col md:flex-row gap-8 md:gap-16 items-start">
+          <div className="w-full md:w-1/2 pt-4 md:pt-24">
+            <h1 className="font-headline text-4xl sm:text-[2.5rem] md:text-[3.5rem] leading-tight tracking-[-0.02em] font-extrabold text-on-surface mb-4 md:mb-6">
               Our Portfolio of<br />
               <span className="text-gradient">Living Masterpieces</span>
             </h1>
-            <p className="font-body text-lg text-on-surface-variant max-w-xl leading-relaxed">
-              We don't just plant; we sculpt space. Explore our collection of architectural landscapes where organic fluidity meets structural precision, creating enduring environments.
+            <p className="font-body text-base sm:text-lg text-on-surface-variant max-w-xl leading-relaxed">
+              We don&apos;t just plant; we sculpt space. Explore our collection of architectural landscapes where organic fluidity meets structural precision, creating enduring environments.
             </p>
           </div>
           <div className="w-full md:w-1/2 relative">
             <div className="aspect-[4/3] rounded-xl overflow-hidden bg-surface-container-low relative">
-              <img alt="Architectural garden with precise stone pathways and lush structural planting" className="object-cover w-full h-full p-1 rounded-xl" src="/images/hydro-culture/hydro-culture-4.jpeg" />
+              <Image fill sizes="(max-width: 768px) 100vw, 50vw" alt="Architectural garden with precise stone pathways and lush structural planting" className="object-cover p-1 rounded-xl" src="/images/hydro-culture/hydro-culture-4.jpeg" />
             </div>
           </div>
         </div>
@@ -90,9 +91,9 @@ export default function ProjectsPage() {
       </section> */}
 
       {/* CTA Section */}
-      <section className="px-6 max-w-3xl mx-auto text-center mb-16">
-        <h2 className="font-headline text-[2.5rem] font-bold text-on-surface mb-6">Have a Vision? Let's Build It.</h2>
-        <p className="font-body text-lg text-on-surface-variant mb-10">Schedule a consultation to discuss the structural and botanical requirements of your next project.</p>
+      <section className="px-6 max-w-3xl mx-auto text-center mb-12 md:mb-16">
+        <h2 className="font-headline text-3xl md:text-[2.5rem] font-bold text-on-surface mb-4 md:mb-6">Have a Vision? Let&apos;s Build It.</h2>
+        <p className="font-body text-base md:text-lg text-on-surface-variant mb-8 md:mb-10">Schedule a consultation to discuss the structural and botanical requirements of your next project.</p>
         <Link href="/contact-us" className="inline-flex items-center justify-center px-8 py-4 text-base font-semibold text-on-primary gradient-primary rounded-md shadow-md hover:shadow-lg transition-all scale-100 hover:scale-[1.02]">
           Start the Process
           <span className="material-symbols-outlined ml-2" style={{ fontVariationSettings: '"FILL" 0' }}>arrow_forward</span>

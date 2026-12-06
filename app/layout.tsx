@@ -1,9 +1,26 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
+import { Manrope, Work_Sans } from "next/font/google";
 import "./globals.css";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 
+const manrope = Manrope({
+  subsets: ["latin"],
+  weight: ["400", "500", "700", "800"],
+  variable: "--font-manrope",
+});
+
+const workSans = Work_Sans({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "900"],
+  variable: "--font-work-sans",
+});
+
 const BASE_URL = "https://www.greenworld.sg";
+
+export const viewport: Viewport = {
+  themeColor: "#2e7d32",
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
@@ -66,7 +83,6 @@ export const metadata: Metadata = {
   alternates: {
     canonical: BASE_URL,
   },
-  themeColor: "#2e7d32",
   category: "landscaping",
 };
 
@@ -74,20 +90,17 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className="light">
+    <html lang="en" className={`light ${manrope.variable} ${workSans.variable}`}>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Work+Sans:wght@300;400;500;600;900&display=swap"
-          rel="stylesheet"
-        />
+        {/* eslint-disable-next-line @next/next/no-page-custom-font */}
         <link
           href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
           rel="stylesheet"
         />
       </head>
-      <body className="bg-background text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed flex flex-col min-h-screen">
+      <body className="bg-background text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed flex flex-col min-h-dvh">
         {/* Local Business JSON-LD Structured Data */}
         <script
           type="application/ld+json"

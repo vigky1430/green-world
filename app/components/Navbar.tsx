@@ -1,12 +1,26 @@
 "use client";
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 
 export default function Navbar() {
   const pathname = usePathname();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
+  useEffect(() => {
+    if (!isMobileMenuOpen) return;
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setIsMobileMenuOpen(false);
+      }
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [isMobileMenuOpen]);
 
   const navLinks = [
     { name: 'Home', path: '/' },
@@ -19,9 +33,9 @@ export default function Navbar() {
 
   return (
     <nav className="bg-[#fcfdf6] dark:bg-neutral-900 border-b border-neutral-200 dark:border-neutral-800 shadow-sm sticky top-0 z-50">
-      <div className="flex justify-between items-center px-4 py-3 md:px-8 md:py-4 max-w-7xl mx-auto">
+      <div className="flex justify-between items-center px-6 py-3 md:px-8 md:py-4 max-w-7xl mx-auto">
         <Link href="/" className="flex items-center gap-2">
-          <img alt="Green World Landscaping Logo" className="h-9 md:h-12 w-auto object-contain" src="/logo.svg" />
+          <Image alt="Green World Landscaping Logo" width={500} height={500} unoptimized className="h-9 md:h-12 w-auto object-contain" src="/logo.svg" />
           <span className="text-[20px] md:text-2xl font-semibold text-[#2e7d32] dark:text-[#66bb6a]">Green World</span>
         </Link>
         
@@ -56,11 +70,13 @@ export default function Navbar() {
 
         {/* Mobile Menu Button */}
         <button 
-          className="md:hidden flex items-center p-1 text-neutral-600 hover:text-[#2e7d32] transition-colors"
-          onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+          type="button"
+          className="md:hidden flex items-center justify-center w-11 h-11 -mr-2 text-neutral-600 hover:text-[#2e7d32] transition-colors cursor-pointer"
+          onClick={() => setIsMobileMenuOpen((prev) => !prev)}
           aria-label="Toggle mobile menu"
+          aria-expanded={isMobileMenuOpen}
         >
-          <span className="material-symbols-outlined text-3xl">
+          <span className="material-symbols-outlined !text-3xl">
             {isMobileMenuOpen ? 'close' : 'menu'}
           </span>
         </button>
@@ -68,7 +84,7 @@ export default function Navbar() {
 
       {/* Mobile Menu */}
       {isMobileMenuOpen && (
-        <div className="md:hidden absolute top-full left-0 right-0 bg-[#fcfdf6] dark:bg-neutral-900 border-b border-neutral-200 dark:border-neutral-800 shadow-lg py-4 px-8 flex flex-col gap-4">
+        <div className="md:hidden absolute top-full left-0 right-0 bg-[#fcfdf6] dark:bg-neutral-900 border-b border-neutral-200 dark:border-neutral-800 shadow-lg py-4 px-6 max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain flex flex-col gap-2">
           {navLinks.map((link) => {
             const isActive =
               link.path === '/'
@@ -79,7 +95,7 @@ export default function Navbar() {
                 key={link.name}
                 href={link.path}
                 onClick={() => setIsMobileMenuOpen(false)}
-                className={`block py-2 transition-colors duration-200 ease-in-out ${
+                className={`block py-2.5 transition-colors duration-200 ease-in-out ${
                   isActive 
                     ? "text-[#2e7d32] dark:text-[#66bb6a] font-bold border-l-4 border-[#2e7d32] pl-3" 
                     : "text-neutral-600 dark:text-neutral-400 font-medium hover:text-[#2e7d32] dark:hover:text-[#66bb6a] pl-4"

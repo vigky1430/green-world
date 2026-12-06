@@ -41,28 +41,28 @@ export const metadata: Metadata = {
 
 export default function ContactUsPage() {
   return (
-    <main className="min-h-screen bg-mesh">
+    <div className="min-h-dvh bg-mesh">
       {/* Hero Section */}
-      <section className="max-w-7xl mx-auto px-6 py-16 text-center">
-        <h1 className="font-headline text-5xl md:text-6xl font-extrabold text-on-surface mb-6 tracking-tight">
-          Let's Grow <span className="text-primary">Something Beautiful</span>
+      <section className="max-w-7xl mx-auto px-6 py-10 md:py-16 text-center">
+        <h1 className="font-headline text-4xl md:text-6xl font-extrabold text-on-surface mb-4 md:mb-6 tracking-tight">
+          Let&apos;s Grow <span className="text-primary">Something Beautiful</span>
         </h1>
-        <p className="font-body text-xl text-on-surface-variant max-w-2xl mx-auto">
-          From residential gardens to commercial green spaces, we're here to bring your vision to life.
+        <p className="font-body text-lg md:text-xl text-on-surface-variant max-w-2xl mx-auto">
+          From residential gardens to commercial green spaces, we&apos;re here to bring your vision to life.
         </p>
       </section>
 
       {/* Main Content */}
-      <section className="max-w-7xl mx-auto px-6 pb-24 grid grid-cols-1 lg:grid-cols-12 gap-12">
+      <section className="max-w-7xl mx-auto px-6 pb-14 md:pb-24 grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-12">
         
         {/* Left Column: Inquiry Form */}
         <ContactForm />
 
         {/* Right Column: Manager & Info Bento */}
-        <div className="lg:col-span-5 space-y-8">
+        <div className="lg:col-span-5 space-y-6 md:space-y-8">
           
           {/* Liaison Card */}
-          <div className="bg-primary-container text-on-primary-container rounded-2xl p-8 overflow-hidden relative group">
+          <div className="bg-primary-container text-on-primary-container rounded-2xl p-6 md:p-8 overflow-hidden relative group">
             <div className="relative z-10 flex flex-col md:flex-row gap-6">
               {/* <img alt="Professional portrait of a friendly manager named Raja" className="w-24 h-24 rounded-full object-cover border-4 border-on-primary-container/20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCc8v_Fp4xJ1h2HVwG75bg17pOese199vEMBnHgtblKSsPyWZqo5eXM8vrzkcy0eEGnZKYaSd00KEJvyG1NrcZF-kHbwwlq6ibLgFn22OgRQ-hEUZs5ONZqjw-B5y26Qo7dr3qwh-UUP7eB_HKrJqfhWunhKfmyjY1lmGqPUDSFZP47MA8xAU4QhmemIizheeeqmCzdU0jFQBHbhg9v_JnEjyfujWlRYZq9WQAF4TTTATU63EXdo3Q_8sD2fvz2lbgPPBdGDmfP2sA" /> */}
               <div>
@@ -71,18 +71,18 @@ export default function ContactUsPage() {
                 <p className="text-sm font-medium opacity-90 mb-4">Operations Manager</p>
                 <div className="flex flex-col gap-2">
                   <a className="flex items-center gap-2 text-sm hover:underline" href="tel:+6592434946">
-                    <span className="material-symbols-outlined text-lg">call</span>
+                    <span className="material-symbols-outlined !text-lg">call</span>
                     +65 92434946
                   </a>
                   <a className="flex items-center gap-2 text-sm hover:underline" href="mailto:gogreenworld03@gmail.com">
-                    <span className="material-symbols-outlined text-lg">mail</span>
+                    <span className="material-symbols-outlined !text-lg">mail</span>
                     gogreenworld03@gmail.com
                   </a>
                 </div>
               </div>
             </div>
             <div className="absolute -right-4 -bottom-4 opacity-10">
-              <span className="material-symbols-outlined text-9xl">nature_people</span>
+              <span className="material-symbols-outlined !text-9xl">nature_people</span>
             </div>
           </div>
 
@@ -126,6 +126,6 @@ export default function ContactUsPage() {
 
         </div>
       </section>
-    </main>
+    </div>
   );
 }

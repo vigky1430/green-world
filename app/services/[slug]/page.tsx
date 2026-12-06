@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
@@ -76,11 +77,11 @@ export default async function ServiceDetailPage({
   return (
     <>
       {/* Service Hero & Detail */}
-      <section className="bg-surface-container-low border-b border-outline-variant/60 py-12 md:py-20 px-6">
+      <section className="bg-surface-container-low border-b border-outline-variant/60 py-8 md:py-20 px-6">
         <div className="max-w-7xl mx-auto">
           <Link
             href="/services"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline mb-8"
+            className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline mb-6 md:mb-8"
           >
             <span className="material-symbols-outlined !text-lg">
               arrow_back
@@ -88,7 +89,7 @@ export default async function ServiceDetailPage({
             Back to All Services
           </Link>
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
             <div className="lg:col-span-6">
               <ServiceImageGallery
                 title={service.title}
@@ -108,11 +109,11 @@ export default async function ServiceDetailPage({
                 </span>
               </div>
 
-              <h1 className="text-4xl md:text-5xl font-extrabold text-on-surface leading-tight tracking-tight">
+              <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-on-surface leading-tight tracking-tight">
                 {service.title}
               </h1>
 
-              <p className="text-lg text-on-surface-variant leading-relaxed">
+              <p className="text-base sm:text-lg text-on-surface-variant leading-relaxed">
                 {service.longDesc}
               </p>
 
@@ -167,8 +168,8 @@ export default async function ServiceDetailPage({
       </section>
 
       {/* Explore Other Services */}
-      <section className="py-20 px-6 max-w-7xl mx-auto">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
+      <section className="py-12 md:py-20 px-6 max-w-7xl mx-auto">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 md:mb-12">
           <div>
             <h2 className="text-3xl font-extrabold text-on-surface mb-2">
               Explore Other Services
@@ -195,11 +196,13 @@ export default async function ServiceDetailPage({
               href={getServiceHref(other.slug)}
               className="group bg-surface-container-low border border-outline-variant rounded-2xl overflow-hidden flex flex-col transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
             >
-              <div className="h-48 overflow-hidden bg-surface-container">
-                <img
+              <div className="relative h-48 overflow-hidden bg-surface-container">
+                <Image
                   src={other.images[0]}
                   alt={other.title}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  fill
+                  sizes="(max-width: 768px) 100vw, 33vw"
+                  className="object-cover transition-transform duration-500 group-hover:scale-110"
                 />
               </div>
               <div className="p-6 flex flex-col flex-1">
