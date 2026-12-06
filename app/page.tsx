@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AnimatedCounter from "@/components/AnimatedCounter";
+import { getServiceHref, SERVICE_SLUGS } from "./services/services-data";
 
 const BASE_URL = "https://www.greenworld.sg";
 
@@ -143,7 +144,7 @@ export default function HomePage() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="md:col-span-2 group relative overflow-hidden rounded-2xl bg-surface-container h-[400px]">
-            <Link href="/services">
+            <Link href={getServiceHref(SERVICE_SLUGS.landscapeDesignAndBuild)}>
               <img className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="large scale landscape architectural project with stone paths and diverse ornamental plants" src="/images/WhatsApp Image 2026-05-03 at 6.54.33 PM.jpeg" />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
               <div className="absolute bottom-0 left-0 p-8 text-on-primary">
@@ -153,7 +154,7 @@ export default function HomePage() {
             </Link>
           </div>
           <div className="group relative overflow-hidden rounded-2xl bg-surface-container h-[400px]">
-            <Link href="/services">
+            <Link href={getServiceHref(SERVICE_SLUGS.landscapeMaintenance)}>
               <img className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="professional gardener trimming hedges with precision tools in a formal garden" src="/images/WhatsApp Image 2026-05-03 at 7.03.52 PM.jpeg" />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
               <div className="absolute bottom-0 left-0 p-8 text-on-primary">
@@ -163,7 +164,7 @@ export default function HomePage() {
             </Link>
           </div>
           <div className="group relative overflow-hidden rounded-2xl bg-surface-container h-[400px]">
-            <Link href="/services">
+            <Link href={getServiceHref(SERVICE_SLUGS.freshFlowersFloralDisplay)}>
               <img className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="vibrant and seasonal fresh flower floral display arrangement" src="/images/floral-display/floral-display-1.jpeg" />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
               <div className="absolute bottom-0 left-0 p-8 text-on-primary">
@@ -173,7 +174,7 @@ export default function HomePage() {
             </Link>
           </div>
           <div className="md:col-span-2 group relative overflow-hidden rounded-2xl bg-surface-container h-[400px]">
-            <Link href="/services">
+            <Link href={getServiceHref(SERVICE_SLUGS.hydroculture)}>
               <img className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" alt="modern hydroculture planting solution for indoor environment" src="/images/hydro-culture/hydro-culture-1.jpeg" />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-transparent to-transparent"></div>
               <div className="absolute bottom-0 left-0 p-8 text-on-primary">

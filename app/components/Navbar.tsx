@@ -28,7 +28,10 @@ export default function Navbar() {
         {/* Desktop Menu */}
         <div className="hidden md:flex items-center gap-8">
           {navLinks.map((link) => {
-            const isActive = pathname === link.path;
+            const isActive =
+              link.path === '/'
+                ? pathname === '/'
+                : pathname === link.path || pathname.startsWith(`${link.path}/`);
             return (
               <Link 
                 key={link.name}
@@ -67,7 +70,10 @@ export default function Navbar() {
       {isMobileMenuOpen && (
         <div className="md:hidden absolute top-full left-0 right-0 bg-[#fcfdf6] dark:bg-neutral-900 border-b border-neutral-200 dark:border-neutral-800 shadow-lg py-4 px-8 flex flex-col gap-4">
           {navLinks.map((link) => {
-            const isActive = pathname === link.path;
+            const isActive =
+              link.path === '/'
+                ? pathname === '/'
+                : pathname === link.path || pathname.startsWith(`${link.path}/`);
             return (
               <Link 
                 key={link.name}

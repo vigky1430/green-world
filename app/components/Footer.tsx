@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { getServiceHref, SERVICE_SLUGS } from '@/app/services/services-data';
 
 export default function Footer() {
   return (
@@ -24,10 +25,10 @@ export default function Footer() {
         <div>
           <h4 className="text-[18px] font-bold text-primary mb-6">Services</h4>
           <ul className="space-y-4">
-            <li><Link className="text-neutral-500 dark:text-neutral-400 hover:underline decoration-[#66bb6a] transition-all opacity-80 hover:opacity-100" href="/services">Landscape maintenance</Link></li>
-            <li><Link className="text-neutral-500 dark:text-neutral-400 hover:underline decoration-[#66bb6a] transition-all opacity-80 hover:opacity-100" href="/services">Landscape Design & Build</Link></li>
-            <li><Link className="text-neutral-500 dark:text-neutral-400 hover:underline decoration-[#66bb6a] transition-all opacity-80 hover:opacity-100" href="/services">Irrigation Systems</Link></li>
-            <li><Link className="text-neutral-500 dark:text-neutral-400 hover:underline decoration-[#66bb6a] transition-all opacity-80 hover:opacity-100" href="/services">Construction Works</Link></li>
+            <li><Link className="text-neutral-500 dark:text-neutral-400 hover:underline decoration-[#66bb6a] transition-all opacity-80 hover:opacity-100" href={getServiceHref(SERVICE_SLUGS.landscapeMaintenance)}>Landscape maintenance</Link></li>
+            <li><Link className="text-neutral-500 dark:text-neutral-400 hover:underline decoration-[#66bb6a] transition-all opacity-80 hover:opacity-100" href={getServiceHref(SERVICE_SLUGS.landscapeDesignAndBuild)}>Landscape Design & Build</Link></li>
+            <li><Link className="text-neutral-500 dark:text-neutral-400 hover:underline decoration-[#66bb6a] transition-all opacity-80 hover:opacity-100" href={getServiceHref(SERVICE_SLUGS.irrigationSystem)}>Irrigation Systems</Link></li>
+            <li><Link className="text-neutral-500 dark:text-neutral-400 hover:underline decoration-[#66bb6a] transition-all opacity-80 hover:opacity-100" href={getServiceHref(SERVICE_SLUGS.constructionWorks)}>Construction Works</Link></li>
           </ul>
         </div>
         <div>

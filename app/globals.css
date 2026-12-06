@@ -87,6 +87,20 @@
   }
 }
 
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+.gallery-dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.9);
+  backdrop-filter: blur(4px);
+}
+
 @layer utilities {
   .gradient-primary { background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-container) 100%); }
   .glass-panel { background: rgba(249, 250, 243, 0.8); backdrop-filter: blur(20px); }
