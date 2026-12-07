@@ -67,8 +67,8 @@ const PROJECTS: Project[] = [
       "Expert tree health assessments, pruning, and precise grass cutting for a local community park.",
     category: "Grass and Tree cutting Services",
     images: [
-      "/images/tree-planting/tree-planting-1.jpeg",
-      "/images/tree-planting/tree-planting-2.jpeg",
+      "/images/WhatsApp Image 2026-05-03 at 7.03.52 PM.jpeg",
+      "/images/WhatsApp Image 2026-05-03 at 6.54.33 PM.jpeg",
     ],
   },
   {
@@ -78,11 +78,10 @@ const PROJECTS: Project[] = [
       "Ongoing seasonal cleanup, turf management, and soil enrichment for a large suburban estate.",
     category: "Landscape maintenance",
     images: [
-      "/images/landscape-maintanance/landscape-maintanance-1.jpeg",
+      "/images/landscape-maintanance/landscape-maintanance-5.jpeg",
       "/images/landscape-maintanance/landscape-maintanance-2.jpeg",
       "/images/landscape-maintanance/landscape-maintanance-3.jpeg",
-      "/images/landscape-maintanance/landscape-maintanance-4.jpeg",
-      "/images/landscape-maintanance/landscape-maintanance-5.jpeg",
+      "/images/WhatsApp Image 2026-05-03 at 6.48.51 PM.jpeg",
     ],
   },
 ];

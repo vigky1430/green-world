@@ -43,8 +43,8 @@ export const SERVICES: Service[] = [
       "General Upkeep",
     ],
     images: [
-      "/images/landscape-maintanance/landscape-maintanance-4.jpeg",
       "/images/landscape-maintanance/landscape-maintanance-5.jpeg",
+      "/images/landscape-maintanance/landscape-maintanance-2.jpeg",
     ],
     color: "surface",
     gridSpan: "md:col-span-4 lg:col-span-8",
@@ -74,8 +74,8 @@ export const SERVICES: Service[] = [
     longDesc:
       "Our arborist-led team provides expert care for your trees and turf. We focus on long-term plant health, using precision techniques to enhance growth and prevent disease.",
     images: [
-      "/images/tree-planting/tree-planting-1.jpeg",
-      "/images/tree-planting/tree-planting-2.jpeg",
+      "/images/WhatsApp Image 2026-05-03 at 7.03.52 PM.jpeg",
+      "/images/WhatsApp Image 2026-05-03 at 6.54.33 PM.jpeg",
     ],
     color: "surface",
     gridSpan: "md:col-span-2 lg:col-span-4",

@@ -60,10 +60,10 @@ export default function HomePage() {
   yearsExperience = Math.max(0, yearsExperience);
 
   const workingImages = [
-    "/images/tree-planting/tree-planting-1.jpeg",
-    "/images/tree-planting/tree-planting-2.jpeg",
-    "/images/landscape-maintanance/landscape-maintanance-4.jpeg",
     "/images/landscape-maintanance/landscape-maintanance-5.jpeg",
+    "/images/WhatsApp Image 2026-05-03 at 7.03.52 PM.jpeg",
+    "/images/hydro-culture/hydro-culture-4.jpeg",
+    "/images/floral-display/floral-display-1.jpeg",
   ];
 
   return (
