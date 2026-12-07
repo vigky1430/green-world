@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { getServiceHref, SERVICE_SLUGS } from '@/app/services/services-data';
+import CertifiedBadges from './CertifiedBadges';
 
 export default function Footer() {
   return (
@@ -22,6 +23,7 @@ export default function Footer() {
               <span className="material-symbols-outlined">phone_in_talk</span>
             </a>
           </div>
+          <CertifiedBadges compact />
         </div>
         <div>
           <h4 className="text-[18px] font-bold text-primary mb-4 md:mb-6">Services</h4>

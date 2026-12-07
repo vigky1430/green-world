@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import AnimatedCounter from "@/components/AnimatedCounter";
+import CertifiedBadges from "../components/CertifiedBadges";
 
 const PAGE_URL = "https://www.greenworld.sg/about-us";
 
@@ -75,6 +76,7 @@ export default function AboutUsPage() {
                 <p className="text-on-surface-variant">Expert-led sustainable projects</p>
               </div>
             </div>
+            <CertifiedBadges className="mt-6 max-w-xl" />
           </div>
           <div className="relative">
             <div className="aspect-square rounded-2xl overflow-hidden shadow-2xl relative">

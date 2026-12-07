@@ -46,6 +46,7 @@ export const metadata: Metadata = {
 };
 
 import ImageSlideshow from "./components/ImageSlideshow";
+import CertifiedBadges from "./components/CertifiedBadges";
 
 export default function HomePage() {
   const startDate = new Date("2024-11-25");
@@ -234,6 +235,7 @@ export default function HomePage() {
                   </div>
                 </div>
               </div>
+              <CertifiedBadges />
             </div>
           </div>
         </div>
