@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     url: PAGE_URL,
     images: [
       {
-        url: "https://www.greenworld.sg/images/hydro-culture/hydro-culture-4.jpeg",
+        url: "https://www.greenworld.sg/images/hydroculture/hydro-culture-4.jpeg",
         width: 1200,
         height: 630,
         alt: "GreenWorld Landscaping project portfolio – architectural garden designs",
@@ -39,7 +39,7 @@ export const metadata: Metadata = {
     title: "Our Projects & Portfolio | GreenWorld Landscaping",
     description:
       "Browse GreenWorld Landscaping's portfolio — architectural gardens, hydroculture installations, and floral displays.",
-    images: ["https://www.greenworld.sg/images/hydro-culture/hydro-culture-4.jpeg"],
+    images: ["https://www.greenworld.sg/images/hydroculture/hydro-culture-4.jpeg"],
   },
 };
 
@@ -60,7 +60,7 @@ export default function ProjectsPage() {
           </div>
           <div className="w-full md:w-1/2 relative">
             <div className="aspect-[4/3] rounded-xl overflow-hidden bg-surface-container-low relative">
-              <Image fill sizes="(max-width: 768px) 100vw, 50vw" alt="Architectural garden with precise stone pathways and lush structural planting" className="object-cover p-1 rounded-xl" src="/images/hydro-culture/hydro-culture-4.jpeg" />
+              <Image fill sizes="(max-width: 768px) 100vw, 50vw" alt="Architectural garden with precise stone pathways and lush structural planting" className="object-cover p-1 rounded-xl" src="/images/hydroculture/hydro-culture-4.jpeg" />
             </div>
           </div>
         </div>

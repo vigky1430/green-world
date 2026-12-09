@@ -163,8 +163,8 @@ function ContactFormContent() {
                 <option value="Landscape Design and Build works">
                   Landscape Design and Build works
                 </option>
-                <option value="Grass and Tree cutting Services">
-                  Grass and Tree cutting Services
+                <option value="Tree Care & Pruning Services">
+                  Tree Care &amp; Pruning Services
                 </option>
                 <option value="Water Features Installation">
                   Water Features Installation

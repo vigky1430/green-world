@@ -24,16 +24,20 @@ export const metadata: Metadata = {
     canonical: BASE_URL,
   },
   openGraph: {
+    type: "website",
+    locale: "en_SG",
+    siteName: "GreenWorld Landscaping",
     title: "GreenWorld Landscaping Singapore | Garden Design & Maintenance",
     description:
       "Transforming ordinary outdoor spaces into breathtaking sustainable sanctuaries. Expert landscape design, garden maintenance, hydroculture, and floral displays in Singapore.",
     url: BASE_URL,
     images: [
       {
-        url: "https://www.greenworld.sg/images/hydro-culture/hydro-culture-1.jpeg",
-        width: 1200,
-        height: 630,
-        alt: "GreenWorld Landscaping Singapore – Breathtaking Garden Designs",
+        url: "https://www.greenworld.sg/images/general/greenworld-work-showcase.jpg",
+        width: 1024,
+        height: 723,
+        type: "image/jpeg",
+        alt: "GreenWorld Landscaping Singapore – Completed Projects and Team Showcase",
       },
     ],
   },
@@ -41,7 +45,7 @@ export const metadata: Metadata = {
     title: "GreenWorld Landscaping Singapore | Garden Design & Maintenance",
     description:
       "Transforming ordinary outdoor spaces into breathtaking sustainable sanctuaries. Expert landscape design, garden maintenance, hydroculture, and floral displays.",
-    images: ["https://www.greenworld.sg/images/hydro-culture/hydro-culture-1.jpeg"],
+    images: ["https://www.greenworld.sg/images/general/greenworld-work-showcase.jpg"],
   },
 };
 
@@ -61,10 +65,10 @@ export default function HomePage() {
   yearsExperience = Math.max(0, yearsExperience);
 
   const workingImages = [
-    "/images/landscape-maintanance/landscape-maintanance-5.jpeg",
-    "/images/WhatsApp Image 2026-05-03 at 7.03.52 PM.jpeg",
-    "/images/hydro-culture/hydro-culture-4.jpeg",
-    "/images/floral-display/floral-display-1.jpeg",
+    "/images/landscape-design-and-build/landscape-maintanance-5.jpeg",
+    "/images/tree-care-and-pruning/WhatsApp Image 2026-05-03 at 7.03.52 PM.jpeg",
+    "/images/hydroculture/hydro-culture-4.jpeg",
+    "/images/fresh-flowers-floral-display/floral-display-1.jpeg",
   ];
 
   return (
@@ -72,7 +76,7 @@ export default function HomePage() {
       {/* Hero Section */}
       <section className="relative flex items-center overflow-hidden bg-surface-container-low">
         <div className="absolute inset-0 z-0">
-          <Image fill sizes="100vw" className="object-cover opacity-20" alt="lush sprawling garden with manicured lawn, architectural shrubs, and soft morning sunlight filtering through oak trees" src="/images/home-hero-bg.webp" />
+          <Image fill sizes="100vw" className="object-cover opacity-20" alt="lush sprawling garden with manicured lawn, architectural shrubs, and soft morning sunlight filtering through oak trees" src="/images/general/home-hero-bg.webp" />
           <div className="absolute inset-0 bg-gradient-to-r from-background/70 via-background/40 to-transparent"></div>
         </div>
         <div className="relative z-10 max-w-7xl mx-auto px-6 py-12 md:py-20 w-full grid md:grid-cols-2 gap-10 md:gap-12 items-center">
@@ -114,7 +118,7 @@ export default function HomePage() {
           <div className="hidden md:grid grid-cols-2 gap-4 h-[500px]">
             <div className="space-y-4 pt-12">
               <div className="relative h-64 rounded-2xl overflow-hidden shadow-2xl group">
-                <Image fill sizes="(max-width: 768px) 100vw, 25vw" className="object-cover transition-transform group-hover:scale-110" alt="close up of vibrant green fern leaves with dew drops in a professional garden setting" src="/images/WhatsApp Image 2026-05-03 at 7.00.10 PM.jpeg" />
+                <Image fill sizes="(max-width: 768px) 100vw, 25vw" className="object-cover transition-transform group-hover:scale-110" alt="close up of vibrant green fern leaves with dew drops in a professional garden setting" src="/images/general/WhatsApp Image 2026-05-03 at 7.00.10 PM.jpeg" />
               </div>
               <div className="h-40 rounded-2xl bg-tertiary-container flex items-center justify-center p-6 text-on-tertiary-container text-center">
                 <div className="space-y-1">
@@ -131,7 +135,7 @@ export default function HomePage() {
                 </div>
               </div>
               <div className="relative h-80 rounded-2xl overflow-hidden shadow-2xl group">
-                <Image fill sizes="(max-width: 768px) 100vw, 25vw" className="object-cover transition-transform group-hover:scale-110" alt="modern backyard patio design with limestone pavers and lush surrounding garden beds" src="/images/WhatsApp Image 2026-05-03 at 6.50.51 PM.jpeg" />
+                <Image fill sizes="(max-width: 768px) 100vw, 25vw" className="object-cover transition-transform group-hover:scale-110" alt="modern backyard patio design with limestone pavers and lush surrounding garden beds" src="/images/general/WhatsApp Image 2026-05-03 at 6.50.51 PM.jpeg" />
               </div>
             </div>
           </div>
@@ -147,7 +151,7 @@ export default function HomePage() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="md:col-span-2 group relative overflow-hidden rounded-2xl bg-surface-container h-[280px] sm:h-[340px] md:h-[400px]">
             <Link href={getServiceHref(SERVICE_SLUGS.landscapeDesignAndBuild)}>
-              <Image fill sizes="(max-width: 768px) 100vw, 66vw" className="object-cover transition-transform duration-500 group-hover:scale-110" alt="large scale landscape architectural project with stone paths and diverse ornamental plants" src="/images/WhatsApp Image 2026-05-03 at 6.54.33 PM.jpeg" />
+              <Image fill sizes="(max-width: 768px) 100vw, 66vw" className="object-cover transition-transform duration-500 group-hover:scale-110" alt="large scale landscape architectural project with stone paths and diverse ornamental plants" src="/images/landscape-design-and-build/landscape-maintanance-5.jpeg" />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/35 to-transparent"></div>
               <div className="absolute bottom-0 left-0 p-6 md:p-8 text-on-primary">
                 <h3 className="text-2xl md:text-3xl font-bold mb-2">Landscape Design and Build works</h3>
@@ -157,7 +161,7 @@ export default function HomePage() {
           </div>
           <div className="group relative overflow-hidden rounded-2xl bg-surface-container h-[280px] sm:h-[340px] md:h-[400px]">
             <Link href={getServiceHref(SERVICE_SLUGS.landscapeMaintenance)}>
-              <Image fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover transition-transform duration-500 group-hover:scale-110" alt="professional gardener trimming hedges with precision tools in a formal garden" src="/images/WhatsApp Image 2026-05-03 at 7.03.52 PM.jpeg" />
+              <Image fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover transition-transform duration-500 group-hover:scale-110" alt="professional gardener trimming hedges with precision tools in a formal garden" src="/images/landscape-maintenance/landscape-maintanance-2.jpeg" />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/35 to-transparent"></div>
               <div className="absolute bottom-0 left-0 p-6 md:p-8 text-on-primary">
                 <h3 className="text-xl md:text-2xl font-bold mb-2">Landscape maintenance</h3>
@@ -167,7 +171,7 @@ export default function HomePage() {
           </div>
           <div className="group relative overflow-hidden rounded-2xl bg-surface-container h-[280px] sm:h-[340px] md:h-[400px]">
             <Link href={getServiceHref(SERVICE_SLUGS.freshFlowersFloralDisplay)}>
-              <Image fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover transition-transform duration-500 group-hover:scale-110" alt="vibrant and seasonal fresh flower floral display arrangement" src="/images/floral-display/floral-display-1.jpeg" />
+              <Image fill sizes="(max-width: 768px) 100vw, 33vw" className="object-cover transition-transform duration-500 group-hover:scale-110" alt="vibrant and seasonal fresh flower floral display arrangement" src="/images/fresh-flowers-floral-display/floral-display-1.jpeg" />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/35 to-transparent"></div>
               <div className="absolute bottom-0 left-0 p-6 md:p-8 text-on-primary">
                 <h3 className="text-xl md:text-2xl font-bold mb-2">Fresh Flower Floral Display</h3>
@@ -177,7 +181,7 @@ export default function HomePage() {
           </div>
           <div className="md:col-span-2 group relative overflow-hidden rounded-2xl bg-surface-container h-[280px] sm:h-[340px] md:h-[400px]">
             <Link href={getServiceHref(SERVICE_SLUGS.hydroculture)}>
-              <Image fill sizes="(max-width: 768px) 100vw, 66vw" className="object-cover transition-transform duration-500 group-hover:scale-110" alt="modern hydroculture planting solution for indoor environment" src="/images/hydro-culture/hydro-culture-1.jpeg" />
+              <Image fill sizes="(max-width: 768px) 100vw, 66vw" className="object-cover transition-transform duration-500 group-hover:scale-110" alt="modern hydroculture planting solution for indoor environment" src="/images/hydroculture/hydro-culture-1.jpeg" />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/35 to-transparent"></div>
               <div className="absolute bottom-0 left-0 p-6 md:p-8 text-on-primary">
                 <h3 className="text-2xl md:text-3xl font-bold mb-2">Hydroculture Service</h3>

@@ -21,16 +21,20 @@ export const metadata: Metadata = {
     canonical: PAGE_URL,
   },
   openGraph: {
+    type: "website",
+    locale: "en_SG",
+    siteName: "GreenWorld Landscaping",
     title: "About GreenWorld Landscaping | Sustainable Landscaping Company",
     description:
       "Learn about GreenWorld Landscaping — our mission to transform landscapes into natural paradises and our commitment to a greener, eco-friendly future.",
     url: PAGE_URL,
     images: [
       {
-        url: "https://www.greenworld.sg/images/WhatsApp%20Image%202026-05-03%20at%206.48.51%20PM.jpeg",
-        width: 1200,
-        height: 630,
-        alt: "GreenWorld Landscaping team working on a sustainable garden project",
+        url: "https://www.greenworld.sg/images/general/greenworld-work-showcase.jpg",
+        width: 1024,
+        height: 723,
+        type: "image/jpeg",
+        alt: "GreenWorld Landscaping team, indoor hydroculture, floral displays, and completed landscape works in Singapore",
       },
     ],
   },
@@ -38,7 +42,7 @@ export const metadata: Metadata = {
     title: "About GreenWorld Landscaping | Sustainable Landscaping Company",
     description:
       "Learn about GreenWorld Landscaping — our mission to transform landscapes into natural paradises and our commitment to eco-friendly, sustainable outdoor spaces.",
-    images: ["https://www.greenworld.sg/images/WhatsApp%20Image%202026-05-03%20at%206.48.51%20PM.jpeg"],
+    images: ["https://www.greenworld.sg/images/general/greenworld-work-showcase.jpg"],
   },
 };
 
@@ -80,7 +84,7 @@ export default function AboutUsPage() {
           </div>
           <div className="relative">
             <div className="aspect-square rounded-2xl overflow-hidden shadow-2xl relative">
-              <Image fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" alt="overhead view of a modern sustainable garden design featuring native plants, stone walkways, and a smart irrigation system" src="/images/WhatsApp Image 2026-05-03 at 6.48.51 PM.jpeg" />
+              <Image fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" alt="overhead view of a modern sustainable garden design featuring native plants, stone walkways, and a smart irrigation system" src="/images/landscape-maintenance/WhatsApp Image 2026-05-03 at 6.48.51 PM.jpeg" />
             </div>
             <div className="bottom-3 left-3 absolute md:-bottom-6 md:-left-6 bg-white p-4 md:p-6 rounded-xl shadow-xl flex items-center gap-3 md:gap-4 border border-surface-container-high">
               <div className="bg-primary-container p-2.5 md:p-3 rounded-lg">
@@ -141,6 +145,31 @@ export default function AboutUsPage() {
               </li>
             </ul>
           </div>
+        </div>
+      </section>
+
+      {/* Our Team & Work in Action Showcase */}
+      <section className="pb-14 md:pb-24 px-6 max-w-6xl mx-auto">
+        <div className="text-center mb-8 md:mb-10">
+          <span className="inline-block px-3.5 py-1 rounded-full bg-secondary-container text-on-secondary-container text-xs font-bold tracking-wider uppercase mb-3">
+            Our Team &amp; Craft
+          </span>
+          <h2 className="text-3xl md:text-4xl font-bold text-on-surface mb-3">
+            Green World in Action
+          </h2>
+          <p className="text-on-surface-variant max-w-2xl mx-auto font-body">
+            From indoor hydroculture and orchid floral displays to courtyard builds and on-site maintenance by our uniformed Singapore crew.
+          </p>
+        </div>
+        <div className="bg-white p-2.5 sm:p-4 rounded-2xl shadow-xl border border-outline-variant/40">
+          <Image
+            src="/images/general/greenworld-work-showcase.jpg"
+            alt="Green World Landscaping showcase collage of completed indoor hydroculture planters, floral displays, courtyard gardens, and uniformed maintenance team in action"
+            width={1024}
+            height={723}
+            sizes="(max-width: 768px) 100vw, 1024px"
+            className="w-full h-auto rounded-xl object-contain"
+          />
         </div>
       </section>
 
@@ -214,7 +243,7 @@ export default function AboutUsPage() {
             </div>
           </div>
           <div className="h-64 sm:h-80 md:h-auto md:w-1/2 md:min-h-[400px] relative">
-            <Image fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover rounded-b-3xl md:rounded-r-3xl md:rounded-bl-none" alt="vibrant garden showing healthy soil, blooming wildflowers, and a modern birdbath attracting local birds" src="/images/floral-display/floral-display-1.jpeg" />
+            <Image fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover rounded-b-3xl md:rounded-r-3xl md:rounded-bl-none" alt="vibrant garden showing healthy soil, blooming wildflowers, and a modern birdbath attracting local birds" src="/images/fresh-flowers-floral-display/floral-display-1.jpeg" />
           </div>
         </div>
       </section>

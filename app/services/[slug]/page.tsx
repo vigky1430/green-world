@@ -7,6 +7,10 @@ import {
   getServiceHref,
   SERVICES,
 } from "../services-data";
+import {
+  getProjectsCategoryHref,
+  hasActiveProjectForService,
+} from "@/app/projects/projects-data";
 import { ServiceImageGallery } from "./ServiceImageGallery";
 
 const BASE_URL = "https://www.greenworld.sg";
@@ -73,6 +77,7 @@ export default async function ServiceDetailPage({
   const otherServices = [1, 2, 3].map(
     (offset) => SERVICES[(currentIndex + offset) % SERVICES.length]
   );
+  const hasRelatedProjects = hasActiveProjectForService(service.title);
 
   return (
     <>
@@ -153,12 +158,15 @@ export default async function ServiceDetailPage({
                     arrow_forward
                   </span>
                 </Link>
-                {service.id === "s2" && (
+                {hasRelatedProjects && (
                   <Link
-                    href="/projects"
-                    className="bg-surface-container-high text-on-surface px-8 py-4 rounded-xl font-bold text-center hover:bg-surface-bright transition-all border border-outline-variant"
+                    href={getProjectsCategoryHref(service.title)}
+                    className="bg-surface-container-high text-on-surface px-8 py-4 rounded-xl font-bold text-center hover:bg-surface-bright transition-all border border-outline-variant inline-flex items-center justify-center gap-2"
                   >
-                    View Portfolio
+                    <span className="material-symbols-outlined !text-xl">
+                      photo_library
+                    </span>
+                    View Related Projects
                   </Link>
                 )}
               </div>

@@ -1,7 +1,7 @@
 export const SERVICE_SLUGS = {
   landscapeMaintenance: "landscape-maintenance",
   landscapeDesignAndBuild: "landscape-design-and-build",
-  grassAndTreeCutting: "grass-and-tree-cutting",
+  treeCareAndPruning: "tree-care-and-pruning",
   waterFeatures: "water-features",
   constructionWorks: "construction-works",
   artificialTurf: "artificial-turf",
@@ -22,7 +22,7 @@ export type Service = {
   longDesc: string;
   features?: string[];
   images: string[];
-  color: "primary" | "surface" | "high";
+  color: "surface" | "high";
   gridSpan: string;
 };
 
@@ -33,18 +33,20 @@ export const SERVICES: Service[] = [
     title: "Landscape maintenance",
     icon: "potted_plant",
     shortDesc:
-      "Ongoing seasonal cleanup, turf management, and soil enrichment for a large suburban estate.",
+      "Ongoing seasonal cleanup, Grass Maintance, and soil enrichment for a large suburban estate.",
     longDesc:
       "Our comprehensive maintenance programs are designed to keep your landscape in peak condition throughout the year. We combine traditional horticultural wisdom with modern soil science to ensure your plants thrive.",
     features: [
       "Seasonal Cleanup",
-      "Turf Management",
+      "Grass Maintance",
       "Soil Enrichment",
       "General Upkeep",
     ],
     images: [
-      "/images/landscape-maintanance/landscape-maintanance-5.jpeg",
-      "/images/landscape-maintanance/landscape-maintanance-2.jpeg",
+      "/images/landscape-maintenance/landscape-maintanance-2.jpeg",
+      "/images/landscape-maintenance/landscape-maintanance-3.jpeg",
+      "/images/landscape-maintenance/WhatsApp Image 2026-05-03 at 6.48.51 PM.jpeg",
+      "/images/landscape-maintenance/WhatsApp Image 2026-05-03 at 6.54.33 PM.jpeg",
     ],
     color: "surface",
     gridSpan: "md:col-span-4 lg:col-span-8",
@@ -59,23 +61,26 @@ export const SERVICES: Service[] = [
     longDesc:
       "From initial concept to final construction, we handle every aspect of your landscape transformation. Our design-build approach ensures that the original vision is preserved while maintaining strict quality control through the build phase.",
     images: [
-      "https://lh3.googleusercontent.com/aida-public/AB6AXuCQDfCgM1JaVHIVN66bpdm_af9Ddrsi6sOuqwC2sNT_lSQo5_-jDBM-VslDrSRONMOGTOJdIhvOVyfk5cisEsTea204GphzXKI-iBTWY8Wi0sYr9l5WxyU2TfIBB9qIy79mZGAxsIVI1ndRr6XvEx-oacgEZxwes707DWdUF3sEuorDDjhzIwT18QhuNuUePhPC4EhDb672XP-1YerFAEL0vYId1Uta5EVcamv0hnxxQ11PVhzTx9zQ8Iugo9rSBCBArRwugoqnFe0",
+      "/images/landscape-design-and-build/landscape-maintanance-5.jpeg",
+      "/images/landscape-design-and-build/WhatsApp Image 2026-12-09 at 7.14.47 PM.jpeg",
+      "/images/landscape-design-and-build/WhatsApp Image 2026-12-09 at 8.41.59 PM.jpeg",
     ],
-    color: "primary",
+    color: "surface",
     gridSpan: "md:col-span-4 lg:col-span-4",
   },
   {
     id: "s3",
-    slug: SERVICE_SLUGS.grassAndTreeCutting,
-    title: "Grass and Tree cutting Services",
+    slug: SERVICE_SLUGS.treeCareAndPruning,
+    title: "Tree Care & Pruning Services",
     icon: "yard",
     shortDesc:
       "Expert tree health assessments, pruning, and precise grass cutting.",
     longDesc:
       "Our arborist-led team provides expert care for your trees and turf. We focus on long-term plant health, using precision techniques to enhance growth and prevent disease.",
     images: [
-      "/images/WhatsApp Image 2026-05-03 at 7.03.52 PM.jpeg",
-      "/images/WhatsApp Image 2026-05-03 at 6.54.33 PM.jpeg",
+      "/images/tree-care-and-pruning/WhatsApp Image 2026-05-03 at 7.03.52 PM.jpeg",
+      "/images/tree-care-and-pruning/WhatsApp Image 2026-12-09 at 6.11.09 PM.jpeg",
+      "/images/tree-care-and-pruning/WhatsApp Image 2026-12-09 at 6.12.13 PM.jpeg",
     ],
     color: "surface",
     gridSpan: "md:col-span-2 lg:col-span-4",
@@ -119,7 +124,7 @@ export const SERVICES: Service[] = [
     shortDesc: "Premium quality, low-maintenance artificial grass installation.",
     longDesc:
       "Transform your lawn with our premium artificial turf solutions. Perfect for high-traffic areas or spots where natural grass struggles, our turf looks and feels like the real thing without the maintenance.",
-    images: ["/images/artificial_turf.png"],
+    images: ["/images/artificial-turf/artificial_turf.png"],
     color: "high",
     gridSpan: "md:col-span-4 lg:col-span-3",
   },
@@ -133,9 +138,9 @@ export const SERVICES: Service[] = [
     longDesc:
       "Embrace the future of planting with our hydroculture services. Ideal for corporate offices and modern homes, these systems offer cleaner, more controlled plant growth with minimal mess.",
     images: [
-      "/images/hydro-culture/hydro-culture-1.jpeg",
-      "/images/hydro-culture/hydro-culture-2.jpeg",
-      "/images/hydro-culture/hydro-culture-3.jpeg",
+      "/images/hydroculture/hydro-culture-1.jpeg",
+      "/images/hydroculture/hydro-culture-2.jpeg",
+      "/images/hydroculture/hydro-culture-3.jpeg",
     ],
     color: "high",
     gridSpan: "md:col-span-4 lg:col-span-3",
@@ -164,8 +169,8 @@ export const SERVICES: Service[] = [
     longDesc:
       "Bring color and fragrance to your space with our custom floral displays. We source the freshest seasonal blooms to create stunning arrangements that elevate any environment.",
     images: [
-      "/images/floral-display/floral-display-1.jpeg",
-      "/images/floral-display/floral-display-2.jpeg",
+      "/images/fresh-flowers-floral-display/floral-display-1.jpeg",
+      "/images/fresh-flowers-floral-display/floral-display-2.jpeg",
     ],
     color: "high",
     gridSpan: "md:col-span-4 lg:col-span-3",
@@ -179,7 +184,7 @@ export const SERVICES: Service[] = [
       "Transform vertical spaces into lush, living art pieces or ultra-realistic artificial green accents.",
     longDesc:
       "Our green walls are architectural focal points. Whether you choose living plants for air purification or premium artificial foliage for zero maintenance, we create vertical gardens that inspire.",
-    images: ["/images/green_wall_installation.png"],
+    images: ["/images/green-wall-installation/green_wall_installation.png"],
     color: "high",
     gridSpan: "md:col-span-4 lg:col-span-12",
   },

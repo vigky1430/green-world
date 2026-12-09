@@ -22,15 +22,15 @@ export const CERTIFICATIONS: Certification[] = [
     height: 255,
     unoptimized: true,
   },
-  // {
-  //   id: "bizsafe-3",
-  //   shortLabel: "bizSAFE Level 3",
-  //   issuer: "WSH Council, Singapore",
-  //   logoSrc: "/images/certification/bizsafe-3-logo.png",
-  //   logoAlt: "bizSAFE Level 3 Certification Logo",
-  //   width: 600,
-  //   height: 600,
-  // },
+  {
+    id: "bizsafe-3",
+    shortLabel: "bizSAFE Level 3",
+    issuer: "WSH Council, Singapore",
+    logoSrc: "/images/certification/bizsafe-3-logo.png",
+    logoAlt: "bizSAFE Level 3 Certification Logo",
+    width: 600,
+    height: 600,
+  },
 ];
 
 interface CertifiedBadgesProps {
@@ -52,7 +52,7 @@ export default function CertifiedBadges({
           {CERTIFICATIONS.map((cert) => (
             <div
               key={cert.id}
-              className="flex items-center gap-2 px-2.5 py-1.5 rounded-lg bg-white border border-outline-variant/40"
+              className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-white border border-outline-variant/40"
             >
               <Image
                 src={cert.logoSrc}
@@ -60,10 +60,10 @@ export default function CertifiedBadges({
                 width={cert.width}
                 height={cert.height}
                 unoptimized={cert.unoptimized}
-                className="h-7 w-7 object-contain flex-shrink-0"
+                className="h-6 w-6 object-contain flex-shrink-0"
               />
               <div className="min-w-0 leading-tight">
-                <p className="text-[11px] font-semibold text-on-surface">
+                <p className="text-[11px] font-semibold text-on-surface whitespace-nowrap">
                   {cert.shortLabel}
                 </p>
                 {/* <p className="text-[10px] text-neutral-500">
@@ -86,7 +86,7 @@ export default function CertifiedBadges({
         {CERTIFICATIONS.map((cert) => (
           <div
             key={cert.id}
-            className="flex items-center gap-2.5 px-3 py-2 rounded-xl bg-white border border-outline-variant/40 shadow-xs"
+            className="flex items-center gap-2 sm:gap-2.5 px-2.5 py-2 sm:px-3 rounded-xl bg-white border border-outline-variant/40 shadow-xs"
           >
             <Image
               src={cert.logoSrc}
@@ -94,10 +94,10 @@ export default function CertifiedBadges({
               width={cert.width}
               height={cert.height}
               unoptimized={cert.unoptimized}
-              className="h-8 w-8 sm:h-9 sm:w-9 object-contain flex-shrink-0"
+              className="h-7 w-7 sm:h-9 sm:w-9 object-contain flex-shrink-0"
             />
             <div className="min-w-0 leading-tight">
-              <p className="text-xs sm:text-sm font-semibold text-on-surface">
+              <p className="text-[11px] sm:text-sm font-semibold text-on-surface whitespace-nowrap">
                 {cert.shortLabel}
               </p>
               {/* <p className="text-[11px] text-on-surface-variant">

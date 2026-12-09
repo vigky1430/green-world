@@ -6,13 +6,11 @@ import Footer from "./components/Footer";
 
 const manrope = Manrope({
   subsets: ["latin"],
-  weight: ["400", "500", "700", "800"],
   variable: "--font-manrope",
 });
 
 const workSans = Work_Sans({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "900"],
   variable: "--font-work-sans",
 });
 
@@ -66,10 +64,11 @@ export const metadata: Metadata = {
       "Transform your outdoor space with GreenWorld Landscaping. Expert garden design, hydroculture, floral displays, and landscape maintenance in Singapore.",
     images: [
       {
-        url: "https://www.greenworld.sg/images/hydro-culture/hydro-culture-1.jpeg",
-        width: 1200,
-        height: 630,
-        alt: "GreenWorld Landscaping – Premium Landscaping in Singapore",
+        url: "https://www.greenworld.sg/images/general/greenworld-work-showcase.jpg",
+        width: 1024,
+        height: 723,
+        type: "image/jpeg",
+        alt: "GreenWorld Landscaping – Completed Projects and Team Showcase in Singapore",
       },
     ],
   },
@@ -78,7 +77,7 @@ export const metadata: Metadata = {
     title: "GreenWorld Landscaping – Premium Landscaping in Singapore",
     description:
       "Transform your outdoor space with GreenWorld Landscaping. Expert garden design, hydroculture, floral displays, and landscape maintenance in Singapore.",
-    images: ["https://www.greenworld.sg/images/hydro-culture/hydro-culture-1.jpeg"],
+    images: ["https://www.greenworld.sg/images/general/greenworld-work-showcase.jpg"],
   },
   alternates: {
     canonical: BASE_URL,
@@ -114,7 +113,7 @@ export default function RootLayout({
                 "Premium landscaping services in Singapore including garden design, hydroculture, floral displays, landscape maintenance, tree planting, and green wall installation.",
               url: BASE_URL,
               logo: `${BASE_URL}/logo.svg`,
-              image: `${BASE_URL}/images/home-hero-bg.webp`,
+              image: `${BASE_URL}/images/general/home-hero-bg.webp`,
               telephone: "+6592434946",
               email: "gogreenworld03@gmail.com",
               address: {

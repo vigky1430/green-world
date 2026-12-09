@@ -1,101 +1,92 @@
 "use client";
 
-import { useCallback, useEffect, useId, useRef, useState } from "react";
+import {
+  Suspense,
+  useCallback,
+  useEffect,
+  useId,
+  useRef,
+  useState,
+} from "react";
 import Image from "next/image";
+import { useSearchParams } from "next/navigation";
 import { useDialogLightDismissFallback } from "@/app/components/useDialogLightDismissFallback";
+import {
+  CATEGORIES,
+  findMatchingCategory,
+  PROJECTS,
+  type Project,
+} from "./projects-data";
 
-type Project = {
-  id: string;
-  title: string;
-  description: string;
-  category: string;
-  images: string[];
-};
+function ProjectCategoryParamSync({
+  onSelectCategoryFromUrl,
+}: {
+  onSelectCategoryFromUrl: (category: string) => void;
+}) {
+  const searchParams = useSearchParams();
+  const categoryParam = searchParams.get("category");
+  const prevCategoryParamRef = useRef<string | null>(null);
 
-const CATEGORIES = [
-  "All",
-  "Landscape maintenance",
-  // "Landscape Design and Build works",
-  "Grass and Tree cutting Services",
-  // "Water Features Installation",
-  // "Artificial Turf Service",
-  "Hydroculture Service",
-  // "Irrigation System Installation",
-  "Fresh Flowers Floral Display",
-  // "Live and Artificial Green Wall Installation",
-  // "Construction Works",
-];
+  useEffect(() => {
+    if (categoryParam) {
+      const matched = findMatchingCategory(categoryParam);
+      if (matched) {
+        onSelectCategoryFromUrl(matched);
+      }
+    } else if (prevCategoryParamRef.current) {
+      onSelectCategoryFromUrl("All");
+    }
+    prevCategoryParamRef.current = categoryParam;
+  }, [categoryParam, onSelectCategoryFromUrl]);
 
-const PROJECTS: Project[] = [
-  {
-    id: "p7",
-    title: "Seasonal Floral Design",
-    description:
-      "Vibrant and seasonal floral arrangements for a luxury event venue.",
-    category: "Fresh Flowers Floral Display",
-    images: [
-      "/images/floral-display/floral-display-1.jpeg",
-      "/images/floral-display/floral-display-2.jpeg",
-    ],
-  },
-  {
-    id: "p8",
-    title: "Corporate Hydroculture",
-    description:
-      "Soil-less planting solutions installed throughout a modern tech office for clean, indoor greenery.",
-    category: "Hydroculture Service",
-    images: [
-      "/images/hydro-culture/hydro-culture-1.jpeg",
-      "/images/hydro-culture/hydro-culture-2.jpeg",
-      "/images/hydro-culture/hydro-culture-3.jpeg",
-      "/images/hydro-culture/hydro-culture-4.jpeg",
-      "/images/hydro-culture/hydro-culture-5.jpeg",
-      "/images/hydro-culture/hydro-culture-6.jpeg",
-      "/images/hydro-culture/hydro-culture-7.jpeg",
-      "/images/hydro-culture/hydro-culture-8.jpeg",
-      "/images/hydro-culture/hydro-culture-9.jpeg",
-      "/images/hydro-culture/hydro-culture-10.jpeg",
-      "/images/hydro-culture/hydro-culture-11.jpeg",
-      "/images/hydro-culture/hydro-culture-12.jpeg",
-      "/images/hydro-culture/hydro-culture-13.jpeg",
-    ],
-  },
-  {
-    id: "p9",
-    title: "City Park Tree Care",
-    description:
-      "Expert tree health assessments, pruning, and precise grass cutting for a local community park.",
-    category: "Grass and Tree cutting Services",
-    images: [
-      "/images/WhatsApp Image 2026-05-03 at 7.03.52 PM.jpeg",
-      "/images/WhatsApp Image 2026-05-03 at 6.54.33 PM.jpeg",
-    ],
-  },
-  {
-    id: "p10",
-    title: "Suburban Routine Upkeep",
-    description:
-      "Ongoing seasonal cleanup, turf management, and soil enrichment for a large suburban estate.",
-    category: "Landscape maintenance",
-    images: [
-      "/images/landscape-maintanance/landscape-maintanance-5.jpeg",
-      "/images/landscape-maintanance/landscape-maintanance-2.jpeg",
-      "/images/landscape-maintanance/landscape-maintanance-3.jpeg",
-      "/images/WhatsApp Image 2026-05-03 at 6.48.51 PM.jpeg",
-    ],
-  },
-];
+  return null;
+}
 
 export default function ProjectsGallery() {
   const [activeCategory, setActiveCategory] = useState("All");
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
   const [currentImageIndex, setCurrentImageIndex] = useState(0);
+  const gallerySectionRef = useRef<HTMLElement>(null);
+  const skipNextScrollRef = useRef(false);
   const dialogRef = useRef<HTMLDialogElement>(null);
   const dialogTitleId = useId();
 
   const filteredProjects = PROJECTS.filter((p) =>
     activeCategory === "All" ? true : p.category === activeCategory
   );
+
+  const handleSelectCategoryFromUrl = useCallback((category: string) => {
+    setActiveCategory(category);
+    if (skipNextScrollRef.current) {
+      skipNextScrollRef.current = false;
+      return;
+    }
+    if (category !== "All") {
+      requestAnimationFrame(() => {
+        gallerySectionRef.current?.scrollIntoView({
+          behavior: "smooth",
+          block: "start",
+        });
+      });
+    }
+  }, []);
+
+  const handleCategoryClick = useCallback((cat: string) => {
+    skipNextScrollRef.current = true;
+    setActiveCategory(cat);
+
+    const params = new URLSearchParams(window.location.search);
+    if (cat === "All") {
+      params.delete("category");
+    } else {
+      params.set("category", cat);
+    }
+    const nextSearch = params.toString();
+    const nextUrl = nextSearch
+      ? `${window.location.pathname}?${nextSearch}`
+      : window.location.pathname;
+    window.history.replaceState(null, "", nextUrl);
+  }, []);
 
   const openModal = useCallback((project: Project) => {
     setSelectedProject(project);
@@ -158,8 +149,18 @@ export default function ProjectsGallery() {
 
   return (
     <>
+      <Suspense fallback={null}>
+        <ProjectCategoryParamSync
+          onSelectCategoryFromUrl={handleSelectCategoryFromUrl}
+        />
+      </Suspense>
+
       {/* Categories/Filters */}
-      <section className="px-6 mb-8 md:mb-12 max-w-screen-2xl mx-auto">
+      <section
+        id="projects-gallery"
+        ref={gallerySectionRef}
+        className="scroll-mt-24 px-6 mb-8 md:mb-12 max-w-screen-2xl mx-auto"
+      >
         <div className="border-b border-surface-variant pb-2">
           <div className="overflow-x-auto pb-2 hide-scrollbar">
             <div className="flex flex-nowrap md:flex-wrap gap-2 md:gap-4 whitespace-nowrap md:whitespace-normal w-max md:w-auto">
@@ -167,7 +168,7 @@ export default function ProjectsGallery() {
                 <button
                   key={cat}
                   type="button"
-                  onClick={() => setActiveCategory(cat)}
+                  onClick={() => handleCategoryClick(cat)}
                   className={`font-label text-xs sm:text-sm uppercase tracking-[0.05em] px-4 py-2 transition-all rounded-full border cursor-pointer ${
                     activeCategory === cat
                       ? "bg-primary text-on-primary border-primary font-bold shadow-md"
