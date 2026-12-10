@@ -197,19 +197,19 @@ export default async function ServiceDetailPage({
           </Link>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
           {otherServices.map((other) => (
             <Link
               key={other.id}
               href={getServiceHref(other.slug)}
               className="group bg-surface-container-low border border-outline-variant rounded-2xl overflow-hidden flex flex-col transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
             >
-              <div className="relative h-48 overflow-hidden bg-surface-container">
+              <div className="relative h-56 lg:h-48 overflow-hidden bg-surface-container">
                 <Image
                   src={other.images[0]}
                   alt={other.title}
                   fill
-                  sizes="(max-width: 768px) 100vw, 33vw"
+                  sizes="(max-width: 1024px) 100vw, 33vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-110"
                 />
               </div>

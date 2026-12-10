@@ -29,7 +29,7 @@ export default function ImageSlideshow({ images, interval = 3000 }: ImageSlidesh
           src={image}
           alt={`Landscaping progress ${index + 1}`}
           fill
-          sizes="(max-width: 768px) 100vw, 50vw"
+          sizes="(max-width: 1024px) 100vw, 50vw"
           className={`object-cover transition-opacity duration-1000 ease-in-out ${
             index === currentIndex ? "opacity-100" : "opacity-0"
           }`}

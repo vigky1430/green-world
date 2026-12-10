@@ -75,7 +75,7 @@ export function ServiceImageGallery({
 
   return (
     <>
-      <div className="relative rounded-3xl overflow-hidden shadow-2xl bg-black aspect-[4/3]">
+      <div className="relative rounded-3xl overflow-hidden shadow-2xl bg-black h-[280px] sm:h-[380px] lg:h-auto lg:aspect-[4/3]">
         <Image
           src={images[0]}
           alt={title}
@@ -169,7 +169,7 @@ export function ServiceImageGallery({
                   </p>
                 </div>
 
-                <div className="flex items-center gap-2">
+                <div className="flex items-center gap-2 flex-wrap justify-center">
                   {images.map((_, idx) => (
                     <button
                       key={idx}

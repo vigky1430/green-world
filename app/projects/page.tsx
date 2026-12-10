@@ -48,8 +48,8 @@ export default function ProjectsPage() {
     <>
       {/* Hero Section */}
       <section className="px-6 mb-12 md:mb-24 max-w-screen-2xl mx-auto pt-4 md:pt-8">
-        <div className="flex flex-col md:flex-row gap-8 md:gap-16 items-start">
-          <div className="w-full md:w-1/2 pt-4 md:pt-24">
+        <div className="flex flex-col lg:flex-row gap-8 lg:gap-16 items-start">
+          <div className="w-full lg:w-1/2 pt-4 lg:pt-24">
             <h1 className="font-headline text-4xl sm:text-[2.5rem] md:text-[3.5rem] leading-tight tracking-[-0.02em] font-extrabold text-on-surface mb-4 md:mb-6">
               Our Portfolio of<br />
               <span className="text-gradient">Living Masterpieces</span>
@@ -58,9 +58,9 @@ export default function ProjectsPage() {
               We don&apos;t just plant; we sculpt space. Explore our collection of architectural landscapes where organic fluidity meets structural precision, creating enduring environments.
             </p>
           </div>
-          <div className="w-full md:w-1/2 relative">
-            <div className="aspect-[4/3] rounded-xl overflow-hidden bg-surface-container-low relative">
-              <Image fill sizes="(max-width: 768px) 100vw, 50vw" alt="Architectural garden with precise stone pathways and lush structural planting" className="object-cover p-1 rounded-xl" src="/images/hydroculture/hydro-culture-4.jpeg" />
+          <div className="w-full lg:w-1/2 relative">
+            <div className="h-[280px] sm:h-[380px] lg:h-auto lg:aspect-[4/3] rounded-xl overflow-hidden bg-surface-container-low relative">
+              <Image fill sizes="(max-width: 1024px) 100vw, 50vw" alt="Architectural garden with precise stone pathways and lush structural planting" className="object-cover p-1 rounded-xl" src="/images/hydroculture/hydro-culture-4.jpeg" />
             </div>
           </div>
         </div>

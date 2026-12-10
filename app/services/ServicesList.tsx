@@ -4,7 +4,7 @@ import { getServiceHref, SERVICES } from "./services-data";
 
 export function ServicesGallery() {
   return (
-    <div className="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-12 gap-6">
+    <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
       {SERVICES.map((service) => {
         const serviceHref = getServiceHref(service.slug);
         const cardStyle =
@@ -46,13 +46,13 @@ export function ServicesGallery() {
 
               <div
                 className={`relative rounded-lg overflow-hidden ${
-                  service.id === "s1" ? "h-64" : "h-40"
+                  service.id === "s1" ? "h-64" : "h-56 sm:h-64 lg:h-40"
                 } mb-6 mt-auto`}
               >
                 <Image
                   alt={service.title}
                   fill
-                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  sizes="(max-width: 1024px) 100vw, 33vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-110"
                   src={service.images[0]}
                 />

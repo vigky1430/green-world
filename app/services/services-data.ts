@@ -49,7 +49,7 @@ export const SERVICES: Service[] = [
       "/images/landscape-maintenance/WhatsApp Image 2026-05-03 at 6.54.33 PM.jpeg",
     ],
     color: "surface",
-    gridSpan: "md:col-span-4 lg:col-span-8",
+    gridSpan: "lg:col-span-8",
   },
   {
     id: "s2",
@@ -66,7 +66,7 @@ export const SERVICES: Service[] = [
       "/images/landscape-design-and-build/WhatsApp Image 2026-12-09 at 8.41.59 PM.jpeg",
     ],
     color: "surface",
-    gridSpan: "md:col-span-4 lg:col-span-4",
+    gridSpan: "lg:col-span-4",
   },
   {
     id: "s3",
@@ -83,7 +83,7 @@ export const SERVICES: Service[] = [
       "/images/tree-care-and-pruning/WhatsApp Image 2026-12-09 at 6.12.13 PM.jpeg",
     ],
     color: "surface",
-    gridSpan: "md:col-span-2 lg:col-span-4",
+    gridSpan: "lg:col-span-4",
   },
   {
     id: "s4",
@@ -98,7 +98,7 @@ export const SERVICES: Service[] = [
       "https://lh3.googleusercontent.com/aida-public/AB6AXuCPvTrNQ81wFG52LunCHnNn5G45oEWQWAxfKh9atNM5WGvMatzahpA30fVzeLAH2xKOtFyxLHjTm_nxSijI6WcJYSTI6No17-Pgzl9t71qa7sxxi39Sm5a7BuNv99nUn57gUW3oRV4W8CvSginQ76Yn0kZZRenXs8MM73zFk-5yTi_Xl8d_cuxH08hG4mmVltrxsjV1Dg8YWMScFw4PNrodZJ1oz-H_rXqWg5TneXGO_ucwJV3NxfiM798Kq8g6mbDvinDNAItsmow",
     ],
     color: "surface",
-    gridSpan: "md:col-span-2 lg:col-span-4",
+    gridSpan: "lg:col-span-4",
   },
   {
     id: "s5",
@@ -114,7 +114,7 @@ export const SERVICES: Service[] = [
       "https://lh3.googleusercontent.com/aida-public/AB6AXuDkW19pTePcyUS8RCygUMqqs-L_DYlfCCXskgfNuMGgpIOj73euoqLVZ0-ni7KPPtW_WhhAWukgCyQI9tl0t5l_HgYaAG--aly_KbHDHQh6DrYPHzGrK3ZQBgEmnzXZ9FH8zkqCJ9cR6mIWsrNusggyL4uubhwQ_G0E-CGsmyP-r2dzN5zjTdHZaGUsXcvoU9eGPkwKozvZsHl2DJnZkZOKqG4uYAq4ALk8b0LPKr41_j5l2dm599bq6XjdktpwTr3j0CwnQb1c300",
     ],
     color: "surface",
-    gridSpan: "md:col-span-2 lg:col-span-4",
+    gridSpan: "lg:col-span-4",
   },
   {
     id: "s6",
@@ -126,7 +126,7 @@ export const SERVICES: Service[] = [
       "Transform your lawn with our premium artificial turf solutions. Perfect for high-traffic areas or spots where natural grass struggles, our turf looks and feels like the real thing without the maintenance.",
     images: ["/images/artificial-turf/artificial_turf.png"],
     color: "high",
-    gridSpan: "md:col-span-4 lg:col-span-3",
+    gridSpan: "lg:col-span-4",
   },
   {
     id: "s7",
@@ -143,7 +143,7 @@ export const SERVICES: Service[] = [
       "/images/hydroculture/hydro-culture-3.jpeg",
     ],
     color: "high",
-    gridSpan: "md:col-span-4 lg:col-span-3",
+    gridSpan: "lg:col-span-4",
   },
   {
     id: "s8",
@@ -157,7 +157,7 @@ export const SERVICES: Service[] = [
       "https://lh3.googleusercontent.com/aida-public/AB6AXuDOdu5IlmQLrCPdZZ0hLDIZ9wisvMLmBXsTmHHmKCG5u_vitDZ5zL2D2Wxv3gg3bF3IL0SzAaNJm6OPFyL62thYWU2pKZsVQJSmdM6JPv_BLjoDqHv0GBE1jo3sTLdZN-BvcRdjAeKbA_FD48acn8f0Ue1mtwDQbVqk7D-0eq2KFwNoKTLypU-2Cb-WQ3F4QBPibyMigEZYsyWhWQj914jKsaEhAL-ysOmAankupRNfzsYqyT3nrQDd2X8R2_yyZU7DrT-zOiiLfdQ",
     ],
     color: "high",
-    gridSpan: "md:col-span-4 lg:col-span-3",
+    gridSpan: "lg:col-span-4",
   },
   {
     id: "s9",
@@ -173,7 +173,7 @@ export const SERVICES: Service[] = [
       "/images/fresh-flowers-floral-display/floral-display-2.jpeg",
     ],
     color: "high",
-    gridSpan: "md:col-span-4 lg:col-span-3",
+    gridSpan: "lg:col-span-6",
   },
   {
     id: "s10",
@@ -186,7 +186,7 @@ export const SERVICES: Service[] = [
       "Our green walls are architectural focal points. Whether you choose living plants for air purification or premium artificial foliage for zero maintenance, we create vertical gardens that inspire.",
     images: ["/images/green-wall-installation/green_wall_installation.png"],
     color: "high",
-    gridSpan: "md:col-span-4 lg:col-span-12",
+    gridSpan: "lg:col-span-6",
   },
 ];
 

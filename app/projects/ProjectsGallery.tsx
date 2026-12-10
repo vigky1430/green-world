@@ -196,18 +196,18 @@ export default function ProjectsGallery() {
             <p>Check back later for updates!</p>
           </div>
         ) : (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8">
             {filteredProjects.map((project) => (
               <article
                 key={project.id}
                 onClick={() => openModal(project)}
                 className="bg-surface-container-lowest rounded-2xl toned-shadow flex flex-col group cursor-pointer transition-all duration-300 hover:-translate-y-2 hover:shadow-xl overflow-hidden border border-outline-variant/30"
               >
-                <div className="aspect-[4/3] w-full relative overflow-hidden">
+                <div className="h-[260px] sm:h-[340px] lg:h-auto lg:aspect-[4/3] w-full relative overflow-hidden">
                   <Image
                     alt={project.title}
                     fill
-                    sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    sizes="(max-width: 1024px) 100vw, 33vw"
                     className="object-cover transition-transform duration-700 group-hover:scale-110"
                     src={project.images[0]}
                   />

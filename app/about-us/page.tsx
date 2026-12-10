@@ -62,7 +62,7 @@ export default function AboutUsPage() {
     <>
       {/* Hero Section */}
       <section className="relative py-12 md:py-20 px-6 overflow-hidden bg-surface-container-low">
-        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 md:gap-12 items-center">
+        <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-10 lg:gap-12 items-center">
           <div className="z-10">
             <span className="inline-block px-4 py-1.5 rounded-full bg-secondary-container text-on-secondary-container text-xs sm:text-sm font-bold tracking-wider mb-5 md:mb-6">ESTABLISHED 2025</span>
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold text-on-surface leading-tight mb-5 md:mb-6">Cultivating the Future of <span className="text-primary">Sustainable Landscapes</span></h1>
@@ -83,10 +83,10 @@ export default function AboutUsPage() {
             <CertifiedBadges className="mt-6 max-w-xl" />
           </div>
           <div className="relative">
-            <div className="aspect-square rounded-2xl overflow-hidden shadow-2xl relative">
-              <Image fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" alt="overhead view of a modern sustainable garden design featuring native plants, stone walkways, and a smart irrigation system" src="/images/landscape-maintenance/WhatsApp Image 2026-05-03 at 6.48.51 PM.jpeg" />
+            <div className="h-[300px] sm:h-[380px] lg:h-auto lg:aspect-square rounded-2xl overflow-hidden shadow-2xl relative">
+              <Image fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" alt="overhead view of a modern sustainable garden design featuring native plants, stone walkways, and a smart irrigation system" src="/images/landscape-maintenance/WhatsApp Image 2026-05-03 at 6.48.51 PM.jpeg" />
             </div>
-            <div className="bottom-3 left-3 absolute md:-bottom-6 md:-left-6 bg-white p-4 md:p-6 rounded-xl shadow-xl flex items-center gap-3 md:gap-4 border border-surface-container-high">
+            <div className="bottom-3 left-3 absolute lg:-bottom-6 lg:-left-6 bg-white p-4 md:p-6 rounded-xl shadow-xl flex items-center gap-3 md:gap-4 border border-surface-container-high">
               <div className="bg-primary-container p-2.5 md:p-3 rounded-lg">
                 <span className="material-symbols-outlined text-on-primary-container" style={{ fontVariationSettings: '"FILL" 1' }}>eco</span>
               </div>
@@ -101,9 +101,9 @@ export default function AboutUsPage() {
 
       {/* Vision & Mission Bento Grid */}
       <section className="py-14 md:py-24 px-6 max-w-7xl mx-auto">
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="grid lg:grid-cols-3 gap-6">
           {/* Mission Card */}
-          <div className="md:col-span-2 bg-primary-container text-on-primary-container p-6 md:p-12 rounded-2xl flex flex-col justify-between">
+          <div className="lg:col-span-2 bg-primary-container text-on-primary-container p-6 md:p-12 rounded-2xl flex flex-col justify-between">
             <div>
               <span className="material-symbols-outlined !text-4xl mb-4 md:mb-6">flag</span>
               <h2 className="text-3xl md:text-4xl font-bold mb-4 md:mb-6">Our Mission</h2>
@@ -180,7 +180,7 @@ export default function AboutUsPage() {
             <h2 className="text-3xl md:text-4xl font-bold text-on-surface mb-4">Innovation at Our Core</h2>
             <p className="text-on-surface-variant max-w-2xl mx-auto font-body">We don&apos;t just use tools; we pioneer new methods to ensure your landscape is smart, sustainable, and stunning.</p>
           </div>
-          <div className="grid md:grid-cols-4 gap-6 md:gap-8">
+          <div className="grid lg:grid-cols-4 gap-6 lg:gap-8">
             <div className="bg-surface rounded-xl p-6 md:p-8 hover:shadow-xl transition-shadow border border-surface-container-high group">
               <div className="bg-secondary-fixed text-on-secondary-fixed w-14 h-14 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
                 <span className="material-symbols-outlined !text-3xl">precision_manufacturing</span>
@@ -215,7 +215,7 @@ export default function AboutUsPage() {
 
       {/* Sustainability Commitment */}
       <section className="py-14 md:py-24 px-6 max-w-7xl mx-auto overflow-hidden">
-        <div className="bg-inverse-surface text-inverse-on-surface rounded-3xl flex flex-col md:flex-row items-stretch">
+        <div className="bg-inverse-surface text-inverse-on-surface rounded-3xl flex flex-col lg:flex-row items-stretch">
           <div className="flex-1 p-6 py-10 md:p-12 lg:p-20">
             <h2 className="text-3xl md:text-4xl font-bold mb-6 md:mb-8">Committed to the <span className="text-primary-fixed">Environment</span></h2>
             <div className="space-y-6 md:space-y-8">
@@ -242,8 +242,8 @@ export default function AboutUsPage() {
               </div>
             </div>
           </div>
-          <div className="h-64 sm:h-80 md:h-auto md:w-1/2 md:min-h-[400px] relative">
-            <Image fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover rounded-b-3xl md:rounded-r-3xl md:rounded-bl-none" alt="vibrant garden showing healthy soil, blooming wildflowers, and a modern birdbath attracting local birds" src="/images/fresh-flowers-floral-display/floral-display-1.jpeg" />
+          <div className="h-64 sm:h-80 lg:h-auto lg:w-1/2 lg:min-h-[400px] relative">
+            <Image fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover rounded-b-3xl lg:rounded-r-3xl lg:rounded-bl-none" alt="vibrant garden showing healthy soil, blooming wildflowers, and a modern birdbath attracting local birds" src="/images/fresh-flowers-floral-display/floral-display-1.jpeg" />
           </div>
         </div>
       </section>

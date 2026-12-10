@@ -86,7 +86,7 @@ function ContactFormContent() {
         </div>
       ) : (
         <form ref={form} onSubmit={sendEmail} className="space-y-5 md:space-y-6">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-5 lg:gap-6">
             <div className="space-y-2">
               <label
                 htmlFor={nameId}
@@ -214,7 +214,7 @@ function ContactFormContent() {
 
           <button
             disabled={status === "loading"}
-            className="w-full md:w-auto min-h-[48px] px-10 py-4 bg-primary text-on-primary font-bold rounded-xl hover:shadow-lg hover:scale-[1.02] transition-all flex items-center justify-center gap-2 disabled:opacity-70 disabled:hover:scale-100 disabled:cursor-not-allowed cursor-pointer"
+            className="w-full lg:w-auto min-h-[48px] px-10 py-4 bg-primary text-on-primary font-bold rounded-xl hover:shadow-lg hover:scale-[1.02] transition-all flex items-center justify-center gap-2 disabled:opacity-70 disabled:hover:scale-100 disabled:cursor-not-allowed cursor-pointer"
             type="submit"
           >
             {status === "loading" ? "Sending..." : "Send Inquiry"}
