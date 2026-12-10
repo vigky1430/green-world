@@ -66,6 +66,7 @@ export default function HomePage() {
 
   const workingImages = [
     "/images/landscape-design-and-build/landscape-maintanance-5.jpeg",
+    "/images/landscape-maintenance/WhatsApp Image 2026-12-10 at 6.06.33 PM.jpeg",
     "/images/tree-care-and-pruning/WhatsApp Image 2026-05-03 at 7.03.52 PM.jpeg",
     "/images/hydroculture/hydro-culture-4.jpeg",
     "/images/fresh-flowers-floral-display/floral-display-1.jpeg",

@@ -327,6 +327,8 @@ export default function ProjectsGallery() {
                 </h1>
                 <p className="text-white/70 text-sm">
                   {selectedProject.category}
+                  {selectedProject.images.length > 1 &&
+                    ` • Image ${currentImageIndex + 1} of ${selectedProject.images.length}`}
                 </p>
               </div>
 

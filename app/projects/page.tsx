@@ -69,26 +69,46 @@ export default function ProjectsPage() {
       <ProjectsGallery />
 
       {/* Before & After Transformation */}
-      {/* <section className="bg-surface-container-low py-16 md:py-24 mb-32">
+      <section className="bg-surface-container-low py-14 md:py-24 mb-14 md:mb-24">
         <div className="max-w-screen-2xl mx-auto px-6">
-          <div className="text-center mb-16">
-            <h2 className="font-headline text-[1.75rem] font-bold text-on-surface mb-4">Structural Transformation</h2>
-            <p className="font-body text-on-surface-variant max-w-2xl mx-auto">Witness the precision of our process. From raw earth to architectural refinement.</p>
+          <div className="text-center mb-10 md:mb-16">
+            <h2 className="font-headline text-2xl sm:text-[1.75rem] font-bold text-on-surface mb-4">
+              Structural Transformation
+            </h2>
+            <p className="font-body text-on-surface-variant max-w-2xl mx-auto">
+              Witness the precision of our process — from an outdated palm-and-shrub bed to a sculptural feature tree centerpiece with natural boulders, gravel mulch, and layered tropical planting.
+            </p>
           </div>
-          <div className="bg-surface-container-lowest rounded-xl p-1 toned-shadow relative">
-            <div className="flex flex-col lg:flex-row h-full">
-              <div className="w-full lg:w-1/2 aspect-video lg:aspect-auto relative group overflow-hidden rounded-tl-lg rounded-bl-lg lg:rounded-bl-none">
-                <img alt="Overgrown, unstructured backyard space" className="object-cover w-full h-full grayscale-[50%]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrTpRjea78EzrqrY4V15MwJN4oP0ipf8ny629E2s8aD55Snv6DtJltw6dkpLqQ-_A4juznHrudaZO0YmmRuO6K3ErTEMzfI8EicSQWQrz0Krh7fHLiTNz8OIkXI3xppwG4PXRX6Rmx63DgAA30YlNLcUH9wChv16KHjt5TAVgpqKl6j_TjsWInpOwzxMxzUasDDUJHZLXn8nLajPeQnWzyfnRdiybnhd5R6Ck6jdw8iXcYRUFQMECg0e_acx-PHXqal4fEi1lIqxI" />
-                <div className="absolute top-4 left-4 glass-panel px-3 py-1 rounded-sm font-label text-xs font-bold uppercase text-on-surface">Before</div>
+          <div className="bg-surface-container-lowest rounded-xl p-1.5 toned-shadow relative">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-1.5">
+              <div className="aspect-[1280/935] relative group overflow-hidden rounded-t-lg lg:rounded-l-lg lg:rounded-tr-none">
+                <Image
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  alt="Before landscaping: circular granite planter with original palms and dense groundcover prior to redesign"
+                  className="object-cover"
+                  src="/images/landscape-design-and-build/WhatsApp Image 2026-12-10 at 8.16.08 PM.jpeg"
+                />
+                <div className="absolute top-4 left-4 glass-panel px-3 py-1.5 rounded-md font-label text-xs font-bold uppercase tracking-wider text-on-surface shadow-sm">
+                  Before &middot; Original Planting
+                </div>
               </div>
-              <div className="w-full lg:w-1/2 aspect-video lg:aspect-auto relative overflow-hidden rounded-tr-lg rounded-br-lg lg:rounded-tr-none">
-                <img alt="Transformed precise modern garden with stone steps" className="object-cover w-full h-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBwgZVe49ZFTganrUTimqIPzORHnFzbZT14XxaJ47flQ68XUJX5uSNoqj_hN9vZ8fMdQoRqRlX64e5634fRzTwvaLGkQvFPsKb2xRJsB6qgi68uSPXC-9Ktt7WOluCOHYzt7ytCMv0PFb2qxunkT2QVQKAn7izMPD9sVcQImNhWm0uVF3OyOKXupyMs5znTxWwc-WTHJiXuN_DqJxF4ONc7sfzYD7QBB9zdX1IK8e3x3cjk0QTQ0Ai4IThEGOI4IR3UC7GGmbQGmss" />
-                <div className="absolute top-4 right-4 glass-panel px-3 py-1 rounded-sm font-label text-xs font-bold uppercase text-primary">After</div>
+              <div className="aspect-[1280/935] relative overflow-hidden rounded-b-lg lg:rounded-r-lg lg:rounded-bl-none">
+                <Image
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  alt="After landscaping: completed circular planter featuring gravel mulch, decorative boulders, and layered tropical plants"
+                  className="object-cover"
+                  src="/images/landscape-design-and-build/transformation-after.jpg"
+                />
+                <div className="absolute top-4 left-4 lg:left-auto lg:right-4 glass-panel px-3 py-1.5 rounded-md font-label text-xs font-bold uppercase tracking-wider text-primary shadow-sm">
+                  After &middot; Completed Design
+                </div>
               </div>
             </div>
           </div>
         </div>
-      </section> */}
+      </section>
 
       {/* CTA Section */}
       <section className="px-6 max-w-3xl mx-auto text-center mb-12 md:mb-16">
