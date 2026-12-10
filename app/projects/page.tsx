@@ -90,7 +90,7 @@ export default function ProjectsPage() {
                   src="/images/landscape-design-and-build/WhatsApp Image 2026-12-10 at 8.16.08 PM.jpeg"
                 />
                 <div className="absolute top-4 left-4 glass-panel px-3 py-1.5 rounded-md font-label text-xs font-bold uppercase tracking-wider text-on-surface shadow-sm">
-                  Before &middot; Original Planting
+                  Before
                 </div>
               </div>
               <div className="aspect-[1280/935] relative overflow-hidden rounded-b-lg lg:rounded-r-lg lg:rounded-bl-none">
@@ -102,7 +102,7 @@ export default function ProjectsPage() {
                   src="/images/landscape-design-and-build/transformation-after.jpg"
                 />
                 <div className="absolute top-4 left-4 lg:left-auto lg:right-4 glass-panel px-3 py-1.5 rounded-md font-label text-xs font-bold uppercase tracking-wider text-primary shadow-sm">
-                  After &middot; Completed Design
+                  After
                 </div>
               </div>
             </div>
