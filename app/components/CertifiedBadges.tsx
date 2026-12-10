@@ -48,11 +48,11 @@ export default function CertifiedBadges({
         <p className="text-[11px] font-semibold uppercase tracking-wider text-primary">
           Certified &amp; Accredited
         </p>
-        <div className="grid grid-cols-2 gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           {CERTIFICATIONS.map((cert) => (
             <div
               key={cert.id}
-              className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-white border border-outline-variant/40"
+              className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-white border border-outline-variant/40 shrink-0"
             >
               <Image
                 src={cert.logoSrc}
@@ -62,7 +62,7 @@ export default function CertifiedBadges({
                 unoptimized={cert.unoptimized}
                 className="h-6 w-6 object-contain flex-shrink-0"
               />
-              <div className="min-w-0 leading-tight">
+              <div className="leading-tight">
                 <p className="text-[11px] font-semibold text-on-surface whitespace-nowrap">
                   {cert.shortLabel}
                 </p>
@@ -82,11 +82,11 @@ export default function CertifiedBadges({
       <p className="text-[11px] font-semibold uppercase tracking-widest text-on-surface-variant">
         Certified &amp; Accredited · Singapore
       </p>
-      <div className="grid grid-cols-2 gap-2.5">
+      <div className="flex flex-wrap items-center gap-2.5">
         {CERTIFICATIONS.map((cert) => (
           <div
             key={cert.id}
-            className="flex items-center gap-2 sm:gap-2.5 px-2.5 py-2 sm:px-3 rounded-xl bg-white border border-outline-variant/40 shadow-xs"
+            className="flex items-center gap-2 sm:gap-2.5 px-2.5 py-2 sm:px-3 rounded-xl bg-white border border-outline-variant/40 shadow-xs shrink-0"
           >
             <Image
               src={cert.logoSrc}
@@ -96,7 +96,7 @@ export default function CertifiedBadges({
               unoptimized={cert.unoptimized}
               className="h-7 w-7 sm:h-9 sm:w-9 object-contain flex-shrink-0"
             />
-            <div className="min-w-0 leading-tight">
+            <div className="leading-tight">
               <p className="text-[11px] sm:text-sm font-semibold text-on-surface whitespace-nowrap">
                 {cert.shortLabel}
               </p>

@@ -75,12 +75,9 @@ export default function ServicesPage() {
         <div className="max-w-4xl mx-auto px-6 text-center">
           <h2 className="text-3xl md:text-4xl font-extrabold mb-5 md:mb-6 text-on-surface">Ready to cultivate your vision?</h2>
           <p className="text-base md:text-lg text-on-surface-variant mb-8 md:mb-10">Whether it&apos;s routine maintenance or a total landscape transformation, our team is ready to bring expertise to your garden.</p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <div className="flex justify-center">
             <Link href="/contact-us" className="w-full sm:w-auto bg-primary text-on-primary px-10 py-4 rounded-xl font-bold text-lg hover:shadow-lg transition-all inline-block text-center">
               Schedule a Consultation
-            </Link>
-            <Link href="/pricing" className="w-full sm:w-auto bg-white border-2 border-primary text-primary px-10 py-4 rounded-xl font-bold text-lg hover:bg-primary-container/10 transition-all inline-block text-center">
-              Download Price Guide
             </Link>
           </div>
         </div>

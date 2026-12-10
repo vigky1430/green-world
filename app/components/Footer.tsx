@@ -6,7 +6,7 @@ import CertifiedBadges from './CertifiedBadges';
 export default function Footer() {
   return (
     <footer className="bg-[#fcfdf6] dark:bg-neutral-950 border-t border-neutral-200 dark:border-neutral-800 mt-auto">
-      <div className="grid grid-cols-1 md:grid-cols-[1.25fr_0.95fr_0.85fr_1fr] gap-8 px-6 py-10 md:px-8 md:py-12 max-w-7xl mx-auto">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.35fr_0.95fr_0.8fr_1fr] gap-8 px-6 py-10 md:px-8 md:py-12 max-w-7xl mx-auto">
         <div className="space-y-5 md:space-y-6">
           <div className="text-xl font-black text-[#2e7d32] dark:text-[#66bb6a] font-headline">
             <Image alt="Green World Landscaping Logo" width={500} height={500} unoptimized className="h-24 md:h-28 w-auto object-contain" src="/logo.svg" />
