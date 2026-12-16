@@ -48,11 +48,11 @@ export default function CertifiedBadges({
         <p className="text-[11px] font-semibold uppercase tracking-wider text-primary">
           Certified &amp; Accredited
         </p>
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2.5">
           {CERTIFICATIONS.map((cert) => (
             <div
               key={cert.id}
-              className="flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-white border border-outline-variant/40 shrink-0"
+              className="flex items-center gap-2 px-3 py-2 rounded-lg bg-white border border-outline-variant/40 shrink-0"
             >
               <Image
                 src={cert.logoSrc}
@@ -60,10 +60,10 @@ export default function CertifiedBadges({
                 width={cert.width}
                 height={cert.height}
                 unoptimized={cert.unoptimized}
-                className="h-6 w-6 object-contain flex-shrink-0"
+                className="h-9 w-9 md:h-12 md:w-12 object-contain flex-shrink-0"
               />
               <div className="leading-tight">
-                <p className="text-[11px] font-semibold text-on-surface whitespace-nowrap">
+                <p className="text-xs font-semibold text-on-surface whitespace-nowrap">
                   {cert.shortLabel}
                 </p>
                 {/* <p className="text-[10px] text-neutral-500">

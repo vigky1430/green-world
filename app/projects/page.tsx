@@ -87,7 +87,7 @@ export default function ProjectsPage() {
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   alt="Before landscaping: circular granite planter with original palms and dense groundcover prior to redesign"
                   className="object-cover"
-                  src="/images/landscape-design-and-build/WhatsApp Image 2026-12-10 at 8.16.08 PM.jpeg"
+                  src="/images/landscape-design-and-build/transformation-before-1.jpeg"
                 />
                 <div className="absolute top-4 left-4 glass-panel px-3 py-1.5 rounded-md font-label text-xs font-bold uppercase tracking-wider text-on-surface shadow-sm">
                   Before

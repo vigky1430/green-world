@@ -131,7 +131,7 @@ export default function HomePage() {
             <div className="space-y-4">
               <div className="h-40 rounded-2xl bg-secondary flex items-center justify-center p-6 text-on-secondary text-center">
                 <div className="space-y-1">
-                  <AnimatedCounter end={10} suffix="+" className="text-4xl font-black" />
+                  <AnimatedCounter end={15} suffix="+" className="text-4xl font-black" />
                   <div className="text-sm font-medium uppercase tracking-widest">Projects Completed</div>
                 </div>
               </div>
