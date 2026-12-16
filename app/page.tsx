@@ -51,6 +51,9 @@ export const metadata: Metadata = {
 
 import ImageSlideshow from "./components/ImageSlideshow";
 import CertifiedBadges from "./components/CertifiedBadges";
+import WorkProgressStickySlider, {
+  type WorkProgressStage,
+} from "./components/WorkProgressStickySlider";
 
 export default function HomePage() {
   const startDate = new Date("2024-11-25");
@@ -70,6 +73,54 @@ export default function HomePage() {
     "/images/tree-care-and-pruning/WhatsApp Image 2026-05-03 at 7.03.52 PM.jpeg",
     "/images/hydroculture/hydro-culture-4.jpeg",
     "/images/fresh-flowers-floral-display/floral-display-1.jpeg",
+  ];
+
+  const workProgressStages: WorkProgressStage[] = [
+    {
+      step: "01",
+      phase: "Site Prep",
+      title: "Excavation & Soil Readiness",
+      description:
+        "We cordon off the work zone safely, clear dated plantings, and excavate root pits while staging enriched soil for healthy establishment.",
+      image: "/images/landscape-design-and-build/transformation-before-1.jpeg",
+      alt: "Circular granite planter during excavation with safety cones and staged soil bags",
+    },
+    {
+      step: "02",
+      phase: "Structural Planting",
+      title: "Tree Placement & Staking",
+      description:
+        "Feature trees are positioned for canopy balance and secured with tripod staking and irrigation lines to protect new root systems.",
+      image: "/images/tree-care-and-pruning/WhatsApp Image 2026-12-09 at 6.11.09 PM.jpeg",
+      alt: "Newly planted young trees supported with tripod stakes alongside fresh soil beds and irrigation",
+    },
+    {
+      step: "03",
+      phase: "Hardscape & Layers",
+      title: "Stone Edging & Underplanting",
+      description:
+        "Natural river pebbles, gravel borders, and layered tropical shrubs tie hardscape walkways seamlessly into the planting beds.",
+      image: "/images/landscape-design-and-build/WhatsApp Image 2026-12-16 at 11.39.49 AM.jpeg",
+      alt: "Staked trees surrounded by lush layered shrubs, river pebble edging, and stone walkways",
+    },
+    {
+      step: "04",
+      phase: "Active Care",
+      title: "Precision Pruning & Upkeep",
+      description:
+        "Our uniformed crew clears spent foliage, trims ornamental plants, and inspects soil moisture to keep every bed thriving.",
+      image: "/images/landscape-maintenance/WhatsApp Image 2026-12-10 at 6.06.33 PM.jpeg",
+      alt: "GreenWorld Landscaping team members tending and pruning lush green terrace planters",
+    },
+    {
+      step: "05",
+      phase: "Final Result",
+      title: "Living Landscape Showcase",
+      description:
+        "A cohesive centerpiece with decorative boulders, clean gravel mulch, and vibrant foliage built to mature gracefully year-round.",
+      image: "/images/landscape-design-and-build/transformation-after.jpg",
+      alt: "Completed circular planter featuring a sculptural centerpiece tree, natural boulders, gravel mulch, and tropical plants",
+    },
   ];
 
   return (
@@ -142,6 +193,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* Work Progress Sticky Slider */}
+      <WorkProgressStickySlider stages={workProgressStages} />
 
       {/* Services Highlights - Bento Grid */}
       <section className="py-14 md:py-24 px-6 max-w-7xl mx-auto">
