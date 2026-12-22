@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     url: BASE_URL,
     images: [
       {
-        url: "https://www.greenworld.sg/images/general/greenworld-work-showcase.jpg",
+        url: "https://www.greenworld.sg/images/general/greenworld-work-showcase.jpeg",
         width: 1024,
         height: 723,
         type: "image/jpeg",
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
     title: "GreenWorld Landscaping Singapore | Garden Design & Maintenance",
     description:
       "Transforming ordinary outdoor spaces into breathtaking sustainable sanctuaries. Expert landscape design, garden maintenance, hydroculture, and floral displays.",
-    images: ["https://www.greenworld.sg/images/general/greenworld-work-showcase.jpg"],
+    images: ["https://www.greenworld.sg/images/general/greenworld-work-showcase.jpeg"],
   },
 };
 

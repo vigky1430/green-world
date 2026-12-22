@@ -53,7 +53,23 @@ export const PROJECTS: Project[] = [
     description:
       "Expert tree health assessments, pruning, and precise grass cutting for a local community park.",
     category: "Tree Care & Pruning Services",
-    images: getServiceImages(SERVICE_SLUGS.treeCareAndPruning),
+    images: getServiceImages(SERVICE_SLUGS.treeCareAndPruning).filter(
+      (image) => !image.startsWith("/images/progress-image/")
+    ),
+  },
+  {
+    id: "p12",
+    title: "Streetscape Palm Replacement & Staking",
+    description:
+      "Step-by-step street-side palm replacement from safe tree clearing and pit excavation to crane-assisted planting, tripod staking, and lush underplanting.",
+    category: "Tree Care & Pruning Services",
+    images: [
+      "/images/progress-image/Progress-image-1.png",
+      "/images/progress-image/Progress-image-2.png",
+      "/images/progress-image/Progress-image-3.png",
+      "/images/progress-image/Progress-image-4.png",
+      "/images/progress-image/Progress-image-5.png",
+    ],
   },
   {
     id: "p10",

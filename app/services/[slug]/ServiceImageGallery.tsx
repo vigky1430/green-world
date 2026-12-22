@@ -112,44 +112,51 @@ export function ServiceImageGallery({
         >
           {isGalleryOpen && (
             <div className="relative w-full max-h-[90dvh] flex flex-col items-center justify-center">
-              {/* Image Container */}
-              <div className="relative w-full h-[min(65vh,calc(90dvh-7.5rem))] sm:h-[min(70vh,calc(90dvh-6rem))] flex items-center justify-center rounded-2xl overflow-hidden shadow-2xl bg-black">
+              {/* Top Close Control */}
+              <div className="w-full flex justify-end mb-3">
                 <button
                   type="button"
                   onClick={closeGallery}
                   aria-label="Close gallery"
-                  className="absolute top-4 right-4 text-white bg-black/60 hover:bg-black/85 w-10 h-10 flex items-center justify-center rounded-full backdrop-blur-md transition-colors z-20 cursor-pointer"
+                  className="text-white bg-white/15 hover:bg-white/25 border border-white/20 w-10 h-10 flex items-center justify-center rounded-full backdrop-blur-md transition-colors cursor-pointer"
                 >
                   <span className="material-symbols-outlined !text-2xl">
                     close
                   </span>
                 </button>
+              </div>
 
-                <Image
-                  src={images[currentImageIndex]}
-                  alt={`${title} - Image ${currentImageIndex + 1}`}
-                  fill
-                  sizes="100vw"
-                  className="object-contain select-none"
-                />
-
+              {/* Image & Navigation Row */}
+              <div className="relative w-full flex items-center justify-center sm:gap-4">
                 <button
                   type="button"
                   onClick={prevImage}
                   aria-label="Previous image"
-                  className="absolute left-3 sm:left-4 top-1/2 -translate-y-1/2 text-white bg-black/50 hover:bg-black/80 p-2.5 sm:p-3 rounded-full backdrop-blur-md transition-all group cursor-pointer"
+                  className="absolute left-2 sm:static top-1/2 -translate-y-1/2 sm:translate-y-0 z-20 shrink-0 text-white bg-black/50 sm:bg-white/15 hover:bg-black/75 sm:hover:bg-white/25 border border-white/20 p-2.5 sm:p-3 rounded-full backdrop-blur-md transition-all group cursor-pointer"
                 >
-                  <span className="material-symbols-outlined !text-2xl sm:!text-3xl group-hover:-translate-x-1 transition-transform">
+                  <span className="material-symbols-outlined !text-2xl sm:!text-3xl group-hover:-translate-x-0.5 transition-transform">
                     chevron_left
                   </span>
                 </button>
+
+                {/* Image Container */}
+                <div className="relative flex-1 w-full h-[min(62vh,calc(90dvh-10rem))] sm:h-[min(68vh,calc(90dvh-8.5rem))] flex items-center justify-center">
+                  <Image
+                    src={images[currentImageIndex]}
+                    alt={`${title} - Image ${currentImageIndex + 1}`}
+                    fill
+                    sizes="(max-width: 640px) 100vw, 85vw"
+                    className="object-contain select-none"
+                  />
+                </div>
+
                 <button
                   type="button"
                   onClick={nextImage}
                   aria-label="Next image"
-                  className="absolute right-3 sm:right-4 top-1/2 -translate-y-1/2 text-white bg-black/50 hover:bg-black/80 p-2.5 sm:p-3 rounded-full backdrop-blur-md transition-all group cursor-pointer"
+                  className="absolute right-2 sm:static top-1/2 -translate-y-1/2 sm:translate-y-0 z-20 shrink-0 text-white bg-black/50 sm:bg-white/15 hover:bg-black/75 sm:hover:bg-white/25 border border-white/20 p-2.5 sm:p-3 rounded-full backdrop-blur-md transition-all group cursor-pointer"
                 >
-                  <span className="material-symbols-outlined !text-2xl sm:!text-3xl group-hover:translate-x-1 transition-transform">
+                  <span className="material-symbols-outlined !text-2xl sm:!text-3xl group-hover:translate-x-0.5 transition-transform">
                     chevron_right
                   </span>
                 </button>

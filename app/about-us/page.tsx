@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     url: PAGE_URL,
     images: [
       {
-        url: "https://www.greenworld.sg/images/general/greenworld-work-showcase.jpg",
+        url: "https://www.greenworld.sg/images/general/greenworld-work-showcase.jpeg",
         width: 1024,
         height: 723,
         type: "image/jpeg",
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     title: "About GreenWorld Landscaping | Sustainable Landscaping Company",
     description:
       "Learn about GreenWorld Landscaping — our mission to transform landscapes into natural paradises and our commitment to eco-friendly, sustainable outdoor spaces.",
-    images: ["https://www.greenworld.sg/images/general/greenworld-work-showcase.jpg"],
+    images: ["https://www.greenworld.sg/images/general/greenworld-work-showcase.jpeg"],
   },
 };
 
@@ -163,7 +163,7 @@ export default function AboutUsPage() {
         </div>
         <div className="bg-white p-2.5 sm:p-4 rounded-2xl shadow-xl border border-outline-variant/40">
           <Image
-            src="/images/general/greenworld-work-showcase.jpg"
+            src="/images/general/greenworld-work-showcase.jpeg"
             alt="Green World Landscaping showcase collage of completed indoor hydroculture planters, floral displays, courtyard gardens, and uniformed maintenance team in action"
             width={1024}
             height={723}
