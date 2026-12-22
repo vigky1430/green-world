@@ -155,8 +155,8 @@ export default function WorkProgressStickySlider({
             From Groundwork to Living Greenery
           </h2>
           <p className="text-on-surface-variant text-base md:text-lg leading-relaxed">
-            Follow our five-stage process on site — from soil excavation and
-            structural tree staking to manicured finishing and ongoing care.
+            Follow our five-stage process on site — from safe clearing and soil
+            excavation to crane-assisted planting, staking, and lush finishing.
           </p>
         </div>
         <Link

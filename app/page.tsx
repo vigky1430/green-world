@@ -78,48 +78,48 @@ export default function HomePage() {
   const workProgressStages: WorkProgressStage[] = [
     {
       step: "01",
-      phase: "Site Prep",
-      title: "Excavation & Soil Readiness",
+      phase: "Site Clearing",
+      title: "Safe Removal & Zone Setup",
       description:
-        "We cordon off the work zone safely, clear dated plantings, and excavate root pits while staging enriched soil for healthy establishment.",
-      image: "/images/landscape-design-and-build/transformation-before-1.jpeg",
-      alt: "Circular granite planter during excavation with safety cones and staged soil bags",
+        "Our crew secures the walkway with safety cones and carefully cuts and clears aged palms to prepare the planter bed for renewal.",
+      image: "/images/progress-image/Progress-image-1.png",
+      alt: "GreenWorld Landscaping crew in safety gear cordoning the walkway with cones while clearing old palms from a street-side planter bed",
     },
     {
       step: "02",
-      phase: "Structural Planting",
-      title: "Tree Placement & Staking",
+      phase: "Soil Excavation",
+      title: "Ground Prep & Site Protection",
       description:
-        "Feature trees are positioned for canopy balance and secured with tripod staking and irrigation lines to protect new root systems.",
-      image: "/images/tree-care-and-pruning/WhatsApp Image 2026-12-09 at 6.11.09 PM.jpeg",
-      alt: "Newly planted young trees supported with tripod stakes alongside fresh soil beds and irrigation",
+        "After clearing, we excavate planting pits, stage soil mounds, and shield the work zone with protective tarps and perimeter barriers.",
+      image: "/images/progress-image/Progress-image-2.png",
+      alt: "Excavated street-side planter bed covered with protective tarps and cordoned off with safety cones and caution tape at dusk",
     },
     {
       step: "03",
-      phase: "Hardscape & Layers",
-      title: "Stone Edging & Underplanting",
+      phase: "Palm Installation",
+      title: "Crane-Assisted Tree Planting",
       description:
-        "Natural river pebbles, gravel borders, and layered tropical shrubs tie hardscape walkways seamlessly into the planting beds.",
-      image: "/images/landscape-design-and-build/WhatsApp Image 2026-12-16 at 11.39.49 AM.jpeg",
-      alt: "Staked trees surrounded by lush layered shrubs, river pebble edging, and stone walkways",
+        "Using a lorry crane, our team lifts and positions mature replacement palms into each pit, guiding and packing soil around the root balls.",
+      image: "/images/progress-image/Progress-image-3.png",
+      alt: "Lorry crane hoisting a mature palm tree into position as the landscaping team guides and anchors the root ball into the soil bed",
     },
     {
       step: "04",
-      phase: "Active Care",
-      title: "Precision Pruning & Upkeep",
+      phase: "Soil Finishing",
+      title: "Backfilling & Walkway Cleanup",
       description:
-        "Our uniformed crew clears spent foliage, trims ornamental plants, and inspects soil moisture to keep every bed thriving.",
-      image: "/images/landscape-maintenance/WhatsApp Image 2026-12-10 at 6.06.33 PM.jpeg",
-      alt: "GreenWorld Landscaping team members tending and pruning lush green terrace planters",
+        "With all palms rooted and aligned along the bed, we backfill and level the soil, collect safety cones, and clear the stone pavement.",
+      image: "/images/progress-image/Progress-image-4.png",
+      alt: "Row of newly planted palm trees along a wall as crew members collect safety cones and clear the paved walkway",
     },
     {
       step: "05",
-      phase: "Final Result",
-      title: "Living Landscape Showcase",
+      phase: "Final Showcase",
+      title: "Tripod Staking & Lush Underplanting",
       description:
-        "A cohesive centerpiece with decorative boulders, clean gravel mulch, and vibrant foliage built to mature gracefully year-round.",
-      image: "/images/landscape-design-and-build/transformation-after.jpg",
-      alt: "Completed circular planter featuring a sculptural centerpiece tree, natural boulders, gravel mulch, and tropical plants",
+        "Each palm is secured with sturdy tripod staking and framed by vibrant green underplanting, delivering a clean, thriving street-side landscape.",
+      image: "/images/progress-image/Progress-image-5.png",
+      alt: "Completed street-side landscape featuring newly planted palm trees secured with tripod stakes and lush green groundcover along the planter bed",
     },
   ];
 
